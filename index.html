@@ -641,7 +641,7 @@
         <span>免責聲明：本工具數據源自公開快照與網路解析，價格可能存在延遲或未同步，請務必自行確認；僅供學術研究參考，不構成投資建議。</span>
       </div>
       <div class="flex items-center gap-3 font-mono text-[11px] flex-wrap">
-        <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-cyan-300 font-bold">Version v2.12.0</span>
+        <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-cyan-300 font-bold">Version v2.15.0</span>
         <span>•</span>
         <button onclick="openDisclaimerModal()" class="text-amber-400 hover:text-amber-300 underline underline-offset-2">免責與法律聲明</button>
         <span>•</span>
@@ -1178,7 +1178,7 @@
           <div>
             <h3 class="text-base font-bold text-white flex items-center gap-2">
               <span>Issue 追蹤與修復記錄 (Issue Tracker)</span>
-              <span class="px-2 py-0.2 rounded-full text-xs font-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">3 已解決</span>
+              <span class="px-2 py-0.2 rounded-full text-xs font-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">8 已解決</span>
             </h3>
             <p class="text-xs text-slate-400">系統已知問題、使用者回饋與修復記錄全透明公開</p>
           </div>
@@ -1206,6 +1206,108 @@
             </a>
           </div>
         </div>
+        <!-- Issue 8 -->
+        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                <i class="fa-solid fa-check mr-1"></i>Issue #8 已修復 (v2.14.0 ~ v2.15.0)
+              </span>
+              <span class="font-bold text-white">輕資產高成長股模型低估與寫死外資明細問題</span>
+            </div>
+            <span class="font-mono text-[11px] text-slate-500">2026-11-24</span>
+          </div>
+          <p class="text-slate-400 leading-relaxed">
+            <strong>【問題現象】</strong>2454 聯發科、3443 創意、3653 健策、2308 台達電、3661 世芯-KY 因研發費用化與高配息遭舊模型嚴重低估；外資機構明細表為靜態快照。<br/>
+            <strong>【修復成果】</strong>導入世界黃金標準 2-Stage FCFF/WACC DCF 升級為 6 模型引擎，採 Vasicek Beta 收斂與 Penman 研發調整（2023–2026 回測 Rank IC 升至 +0.149），並新增每日自動同步的 <code>data/analyst_ratings.json</code>。
+          </p>
+        </div>
+
+        <!-- Issue 7 -->
+        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                <i class="fa-solid fa-check mr-1"></i>Issue #7 已修復 (v2.13.0)
+              </span>
+              <span class="font-bold text-white">盤中報價受限排程延遲與漲跌停鎖死顯示 0.0000 異常</span>
+            </div>
+            <span class="font-mono text-[11px] text-slate-500">2026-11-24</span>
+          </div>
+          <p class="text-slate-400 leading-relaxed">
+            <strong>【問題現象】</strong>GitHub Actions 免費排程尖峰延遲導致報價停在昨日收盤；TWSE MIS 鎖漲跌停時 <code>z="-"</code> 且市價委託欄為 <code>0.0000</code>。<br/>
+            <strong>【修復成果】</strong>實作瀏覽器直連秒級盤中報價引擎（0.4 秒同步 125+ 檔），並修復漲跌停鎖死價格解析與紅/綠徽章顯示。
+          </p>
+        </div>
+
+        <!-- Issue 6 -->
+        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                <i class="fa-solid fa-check mr-1"></i>Issue #6 已修復 (v2.11.0 ~ v2.12.0)
+              </span>
+              <span class="font-bold text-white">移除前端硬編碼快照與五大區間假數據</span>
+            </div>
+            <span class="font-mono text-[11px] text-slate-500">2026-11-23</span>
+          </div>
+          <p class="text-slate-400 leading-relaxed">
+            <strong>【問題現象】</strong>舊版 <code>LIVE_QUOTES_20261109</code> 與合成區間報酬率會覆蓋即時行情，且估值模型依賴商業快照。<br/>
+            <strong>【修復成果】</strong>建置每日自動基本面管線 <code>data/fundamentals.json</code>（127/127 覆蓋真實 Yahoo K 線區間報酬），並建立 <code>scripts/backtest_valuation.py</code> 實證回測。
+          </p>
+        </div>
+
+        <!-- Issue 5 -->
+        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                <i class="fa-solid fa-check mr-1"></i>Issue #5 已修復 (v2.10.1)
+              </span>
+              <span class="font-bold text-white">長榮 (2603)、緯穎 (6669) 404 與景碩 (3189) 估值週期脫節</span>
+            </div>
+            <span class="font-mono text-[11px] text-slate-500">2026-11-19</span>
+          </div>
+          <p class="text-slate-400 leading-relaxed">
+            <strong>【問題現象】</strong>部分台股 URL slug 404 導致抓取失敗；切換分頁「整頁加入雷達」未依篩選條件連動；缺少延遲警示標語。<br/>
+            <strong>【修復成果】</strong>校正 2603/6669/3231 slug、新增 <code>localStorage</code> 自我修復水合機制、加入頂部延遲警示與完整免責聲明彈窗。
+          </p>
+        </div>
+
+        <!-- Issue 4 -->
+        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                <i class="fa-solid fa-check mr-1"></i>Issue #4 已修復 (v2.10.0)
+              </span>
+              <span class="font-bold text-white">市值前 50 大僅 10 筆、前 100 大僅 45 筆顯示異常</span>
+            </div>
+            <span class="font-mono text-[11px] text-slate-500">2026-11-09</span>
+          </div>
+          <p class="text-slate-400 leading-relaxed">
+            <strong>【問題現象】</strong>大盤上漲後，榜單因硬性寫死 <code>.filter(activeUpside &gt; 0)</code> 過濾掉公允與溢價股，導致 50 大僅剩 10 檔、100 大僅剩 45 檔。<br/>
+            <strong>【修復成果】</strong>移除硬性過濾確保完整呈現 50 / 100 / 全市場標的，並於工具列新增「全部標的 vs 僅看折價股」快捷切換按鈕。
+          </p>
+        </div>
+
+        <!-- Issue 3 -->
+        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                <i class="fa-solid fa-check mr-1"></i>Issue #3 已修復 (v2.6.0 ~ v2.7.0)
+              </span>
+              <span class="font-bold text-white">瑞儀、裕隆、中磊股價偏低與無市值前百大過濾問題</span>
+            </div>
+            <span class="font-mono text-[11px] text-slate-500">2026-11-09</span>
+          </div>
+          <p class="text-slate-400 leading-relaxed">
+            <strong>【問題現象】</strong>舊快照股價未與盤中同步，且榜單混入冷門小型股干擾藍籌篩選。<br/>
+            <strong>【修復成果】</strong>介接證交所／櫃買中心官方 MIS 即時報價與普通股本（<code>t187ap03_L</code>），新增臺灣 50 與市值前 100 大專屬分頁。
+          </p>
+        </div>
+
         <!-- Feature 1 -->
         <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-2">
           <div class="flex items-center justify-between flex-wrap gap-2">
