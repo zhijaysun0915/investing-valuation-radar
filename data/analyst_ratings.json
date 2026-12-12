@@ -1,18 +1,18 @@
 {
   "version": "2.15.0",
-  "updatedAt": "2026-12-12 08:26:14",
-  "timestamp": 1797035174,
+  "updatedAt": "2026-12-12 19:58:24",
+  "timestamp": 1797076704,
   "total": 39,
   "freshFetched": {
     "us": 7,
-    "investing": 31
+    "investing": 28
   },
   "stocks": {
     "NVDA": {
       "code": "NVDA",
       "name": "英偉達 (NVIDIA)",
       "source": "Yahoo Finance 華爾街投行評級紀錄",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Melius Research",
@@ -92,7 +92,7 @@
       "code": "AAPL",
       "name": "蘋果 (Apple)",
       "source": "Yahoo Finance 華爾街投行評級紀錄",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "China Renaissance",
@@ -172,7 +172,7 @@
       "code": "TSLA",
       "name": "特斯拉 (Tesla)",
       "source": "Yahoo Finance 華爾街投行評級紀錄",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "GLJ Research",
@@ -252,7 +252,7 @@
       "code": "MSFT",
       "name": "微軟 (Microsoft)",
       "source": "Yahoo Finance 華爾街投行評級紀錄",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Bernstein",
@@ -332,7 +332,7 @@
       "code": "AMD",
       "name": "超微 (AMD)",
       "source": "Yahoo Finance 華爾街投行評級紀錄",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "B of A Securities",
@@ -412,7 +412,7 @@
       "code": "AVGO",
       "name": "博通 (Broadcom)",
       "source": "Yahoo Finance 華爾街投行評級紀錄",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Rosenblatt",
@@ -492,7 +492,7 @@
       "code": "TSM",
       "name": "台積電 ADR (TSM)",
       "source": "Yahoo Finance 華爾街投行評級紀錄",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Bernstein",
@@ -572,7 +572,7 @@
       "code": "2330",
       "name": "台積電",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Bernstein SocGen Group",
@@ -630,7 +630,7 @@
       "code": "2454",
       "name": "聯發科",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -688,7 +688,7 @@
       "code": "2317",
       "name": "鴻海",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -746,7 +746,7 @@
       "code": "2308",
       "name": "台達電",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -756,7 +756,7 @@
           "upside": "+125.13%",
           "prevTarget": "2,500.00",
           "action": "持平",
-          "date": "2026年10月29日"
+          "date": "2026年10月30日"
         },
         {
           "firm": "JPMorgan",
@@ -766,7 +766,7 @@
           "upside": "-71.73%",
           "prevTarget": "320.00",
           "action": "持平",
-          "date": "2026年10月29日"
+          "date": "2026年10月30日"
         },
         {
           "firm": "Nomura/Instinet",
@@ -776,7 +776,7 @@
           "upside": "+128.27%",
           "prevTarget": "2,650.00",
           "action": "持平",
-          "date": "2026年10月29日"
+          "date": "2026年10月30日"
         },
         {
           "firm": "Nomura/Instinet",
@@ -786,7 +786,7 @@
           "upside": "+177.49%",
           "prevTarget": "2,800.00",
           "action": "持平",
-          "date": "2026年07月30日"
+          "date": "2026年07月31日"
         },
         {
           "firm": "Macquarie",
@@ -796,7 +796,7 @@
           "upside": "+130.37%",
           "prevTarget": "3,030.00",
           "action": "持平",
-          "date": "2026年07月30日"
+          "date": "2026年07月31日"
         }
       ]
     },
@@ -804,7 +804,7 @@
       "code": "6669",
       "name": "緯穎",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Nomura/Instinet",
@@ -920,7 +920,7 @@
       "code": "2603",
       "name": "長榮",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -968,7 +968,7 @@
       "code": "8299",
       "name": "群聯電子",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Macquarie",
@@ -1026,7 +1026,7 @@
       "code": "3037",
       "name": "欣興",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -1084,14 +1084,14 @@
       "code": "2382",
       "name": "廣達",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-10 18:39",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Goldman Sachs",
           "rating": "持有",
           "target": "280.00",
           "targetNum": 280.0,
-          "upside": "+4.48%",
+          "upside": "+7.07%",
           "prevTarget": "300.00",
           "action": "持平",
           "date": "2026年11月17日"
@@ -1101,7 +1101,7 @@
           "rating": "買入",
           "target": "375.00",
           "targetNum": 375.0,
-          "upside": "+39.93%",
+          "upside": "+43.40%",
           "prevTarget": "450.00",
           "action": "持平",
           "date": "2026年11月12日"
@@ -1111,7 +1111,7 @@
           "rating": "賣出",
           "target": "290.00",
           "targetNum": 290.0,
-          "upside": "+8.21%",
+          "upside": "+10.90%",
           "prevTarget": "250.00",
           "action": "持平",
           "date": "2026年10月20日"
@@ -1121,7 +1121,7 @@
           "rating": "買入",
           "target": "626.00",
           "targetNum": 626.0,
-          "upside": "+133.58%",
+          "upside": "+139.39%",
           "prevTarget": "524.00",
           "action": "持平",
           "date": "2026年08月13日"
@@ -1132,7 +1132,7 @@
       "code": "3231",
       "name": "緯創",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Nomura/Instinet",
@@ -1248,7 +1248,7 @@
       "code": "2379",
       "name": "瑞昱",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Macquarie",
@@ -1306,7 +1306,7 @@
       "code": "2408",
       "name": "南亞科",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Macquarie",
@@ -1364,7 +1364,7 @@
       "code": "2344",
       "name": "華邦電",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -1422,7 +1422,7 @@
       "code": "0700",
       "name": "騰訊控股",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -1432,7 +1432,7 @@
           "upside": "+61.29%",
           "prevTarget": "625.00",
           "action": "持平",
-          "date": "2026年11月20日"
+          "date": "2026年11月19日"
         },
         {
           "firm": "Citi",
@@ -1442,7 +1442,7 @@
           "upside": "+81.16%",
           "prevTarget": "755.00",
           "action": "持平",
-          "date": "2026年11月20日"
+          "date": "2026年11月19日"
         },
         {
           "firm": "StoneX",
@@ -1452,7 +1452,7 @@
           "upside": "+49.77%",
           "prevTarget": "625.00",
           "action": "持平",
-          "date": "2026年11月19日"
+          "date": "2026年11月18日"
         },
         {
           "firm": "Nomura/Instinet",
@@ -1462,7 +1462,7 @@
           "upside": "+67.63%",
           "prevTarget": "659.00",
           "action": "持平",
-          "date": "2026年11月19日"
+          "date": "2026年11月18日"
         },
         {
           "firm": "CLSA",
@@ -1472,7 +1472,7 @@
           "upside": "+87.21%",
           "prevTarget": "685.00",
           "action": "持平",
-          "date": "2026年11月19日"
+          "date": "2026年11月18日"
         }
       ]
     },
@@ -1480,7 +1480,7 @@
       "code": "1303",
       "name": "南亞",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "UBS",
@@ -1538,7 +1538,7 @@
       "code": "3653",
       "name": "健策",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -1596,7 +1596,7 @@
       "code": "6239",
       "name": "力成",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "CLSA",
@@ -1624,7 +1624,7 @@
       "code": "6274",
       "name": "台燿",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "UBS",
@@ -1634,7 +1634,7 @@
           "upside": "+92.63%",
           "prevTarget": "-",
           "action": "新納入",
-          "date": "2026年11月22日"
+          "date": "2026年11月23日"
         },
         {
           "firm": "Nomura/Instinet",
@@ -1644,7 +1644,7 @@
           "upside": "+256.78%",
           "prevTarget": "2,115.00",
           "action": "持平",
-          "date": "2026年10月29日"
+          "date": "2026年10月30日"
         },
         {
           "firm": "CLSA",
@@ -1654,7 +1654,7 @@
           "upside": "+276.88%",
           "prevTarget": "1,900.00",
           "action": "持平",
-          "date": "2026年07月26日"
+          "date": "2026年07月27日"
         },
         {
           "firm": "Nomura/Instinet",
@@ -1664,7 +1664,7 @@
           "upside": "+254.27%",
           "prevTarget": "1,710.00",
           "action": "持平",
-          "date": "2026年06月29日"
+          "date": "2026年06月30日"
         },
         {
           "firm": "CLSA",
@@ -1674,7 +1674,7 @@
           "upside": "+168.01%",
           "prevTarget": "650.00",
           "action": "持平",
-          "date": "2026年05月06日"
+          "date": "2026年05月07日"
         }
       ]
     },
@@ -1682,7 +1682,7 @@
       "code": "1326",
       "name": "台化",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -1740,7 +1740,7 @@
       "code": "2002",
       "name": "中鋼",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Citi",
@@ -1816,7 +1816,7 @@
       "code": "2376",
       "name": "技嘉",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Citi",
@@ -1864,7 +1864,7 @@
       "code": "2892",
       "name": "第一金",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -1922,7 +1922,7 @@
       "code": "4938",
       "name": "和碩",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Goldman Sachs",
@@ -1980,7 +1980,7 @@
       "code": "6285",
       "name": "啟碁",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Macquarie",
@@ -1990,7 +1990,7 @@
           "upside": "+46.46%",
           "prevTarget": "330.00",
           "action": "持平",
-          "date": "2026年11月05日"
+          "date": "2026年11月06日"
         },
         {
           "firm": "Macquarie",
@@ -2000,7 +2000,7 @@
           "upside": "+66.67%",
           "prevTarget": "275.00",
           "action": "持平",
-          "date": "2026年08月05日"
+          "date": "2026年08月06日"
         },
         {
           "firm": "Macquarie",
@@ -2010,7 +2010,7 @@
           "upside": "+38.89%",
           "prevTarget": "130.00",
           "action": "持平",
-          "date": "2026年05月06日"
+          "date": "2026年05月07日"
         },
         {
           "firm": "Goldman Sachs",
@@ -2020,7 +2020,7 @@
           "upside": "+8.08%",
           "prevTarget": "187.00",
           "action": "持平",
-          "date": "2026年03月19日"
+          "date": "2026年03月20日"
         }
       ]
     },
@@ -2028,7 +2028,7 @@
       "code": "6488",
       "name": "環球晶",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Citi",
@@ -2086,7 +2086,7 @@
       "code": "8069",
       "name": "元太",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
@@ -2144,7 +2144,7 @@
       "code": "1216",
       "name": "統一",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "Macquarie",
@@ -2154,7 +2154,7 @@
           "upside": "-1.79%",
           "prevTarget": "78.00",
           "action": "持平",
-          "date": "2026年11月08日"
+          "date": "2026年11月09日"
         },
         {
           "firm": "Macquarie",
@@ -2164,7 +2164,7 @@
           "upside": "-0.51%",
           "prevTarget": "73.00",
           "action": "持平",
-          "date": "2026年08月09日"
+          "date": "2026年08月10日"
         },
         {
           "firm": "Macquarie",
@@ -2174,7 +2174,7 @@
           "upside": "-6.89%",
           "prevTarget": "74.00",
           "action": "持平",
-          "date": "2026年05月10日"
+          "date": "2026年05月11日"
         },
         {
           "firm": "Macquarie",
@@ -2184,7 +2184,7 @@
           "upside": "-5.61%",
           "prevTarget": "78.00",
           "action": "持平",
-          "date": "2026年03月08日"
+          "date": "2026年03月09日"
         }
       ]
     },
@@ -2192,7 +2192,7 @@
       "code": "3044",
       "name": "健鼎",
       "source": "Investing.com 公開分析師共識表",
-      "updatedAt": "2026-12-12 08:26",
+      "updatedAt": "2026-12-12 19:58",
       "ratings": [
         {
           "firm": "JPMorgan",
