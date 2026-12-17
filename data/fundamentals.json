@@ -1,7 +1,7 @@
 {
  "version": "2.15.0",
- "updatedAt": "2026-12-17 01:54:04",
- "timestamp": 1797443644,
+ "updatedAt": "2026-12-17 10:39:54",
+ "timestamp": 1797475194,
  "total": 127,
  "coverage": {
   "perf": 127,
@@ -39,12 +39,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 2000.0,
-    "baseDate": "2026-12-15",
-    "w1": -6.1,
-    "m1": -14.89,
-    "q1": -16.14,
-    "y1": 39.37
+    "basePrice": 2085.0,
+    "baseDate": "2026-12-17",
+    "w1": -1.18,
+    "m1": -3.92,
+    "q1": -14.02,
+    "y1": 45.8
    },
    "analystTarget": 3422.71,
    "analystHigh": 5000.0,
@@ -53,7 +53,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 149.975,
-   "trailingEps": 97.47,
+   "trailingEps": 98.44,
    "quality": {
     "score": 5,
     "max": 5,
@@ -66,27 +66,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "20.4x",
-   "pb": "7.41x",
-   "divYield": 1.1,
-   "fairValue": 2835.06,
-   "fairRange": "2,147.99 - 3,458.98",
+   "pe": "20.6x",
+   "pb": "7.49x",
+   "divYield": 1.09,
+   "fairValue": 2884.92,
+   "fairRange": "2,257.63 - 3,458.97",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 3102.14,
+    "fcffDcf": 3073.4,
     "rim": null,
-    "oj": 3458.98,
-    "subIndPe": 2770.83,
-    "blWarranted": 2147.99,
-    "evEbitda": 2969.26
+    "oj": 3458.97,
+    "subIndPe": 2847.79,
+    "blWarranted": 2257.63,
+    "evEbitda": 3087.47
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 8.62,
    "wacc": 8.48,
    "betaAdj": 1.11,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2454": {
    "code": "2454",
@@ -96,12 +96,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 3355.0,
-    "baseDate": "2026-12-15",
-    "w1": -11.13,
-    "m1": -18.57,
-    "q1": -24.27,
-    "y1": 136.27
+    "basePrice": 3610.0,
+    "baseDate": "2026-12-17",
+    "w1": -4.87,
+    "m1": -5.99,
+    "q1": -19.78,
+    "y1": 153.33
    },
    "analystTarget": 6126.11,
    "analystHigh": 10400.0,
@@ -122,27 +122,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "54.0x",
-   "pb": "11.51x",
-   "divYield": 1.59,
-   "fairValue": 2873.56,
-   "fairRange": "2,281.62 - 3,773.06",
+   "pe": "56.5x",
+   "pb": "12.04x",
+   "divYield": 1.52,
+   "fairValue": 2898.96,
+   "fairRange": "2,328.27 - 3,772.98",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 2405.51,
     "rim": null,
-    "oj": 3773.06,
-    "subIndPe": 3397.5,
-    "blWarranted": 2281.62,
-    "evEbitda": 2616.76
+    "oj": 3772.98,
+    "subIndPe": 3504.63,
+    "blWarranted": 2328.27,
+    "evEbitda": 2515.31
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 9.74,
    "wacc": 9.35,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2303": {
    "code": "2303",
@@ -152,12 +152,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 79.7,
-    "baseDate": "2026-12-15",
-    "w1": -10.35,
-    "m1": -21.48,
-    "q1": -42.45,
-    "y1": 61.99
+    "basePrice": 86.0,
+    "baseDate": "2026-12-17",
+    "w1": -2.38,
+    "m1": -6.93,
+    "q1": -41.69,
+    "y1": 70.63
    },
    "analystTarget": 145.71,
    "analystHigh": 258.0,
@@ -178,27 +178,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "11.8x",
-   "pb": "2.12x",
-   "divYield": 3.27,
-   "fairValue": 79.27,
-   "fairRange": "51.84 - 113.80",
+   "pe": "12.2x",
+   "pb": "2.20x",
+   "divYield": 3.16,
+   "fairValue": 80.54,
+   "fairRange": "51.84 - 119.40",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 51.84,
     "rim": 62.4,
     "oj": 80.61,
-    "subIndPe": 82.3,
-    "blWarranted": 95.79,
-    "evEbitda": 113.8
+    "subIndPe": 84.58,
+    "blWarranted": 97.49,
+    "evEbitda": 119.4
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 9.74,
    "wacc": 9.08,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3711": {
    "code": "3711",
@@ -208,12 +208,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 482.5,
-    "baseDate": "2026-12-15",
-    "w1": -10.32,
-    "m1": -19.31,
-    "q1": -18.5,
-    "y1": 110.7
+    "basePrice": 527.0,
+    "baseDate": "2026-12-17",
+    "w1": -1.68,
+    "m1": 1.35,
+    "q1": -14.17,
+    "y1": 130.63
    },
    "analystTarget": 829.68,
    "analystHigh": 950.0,
@@ -222,7 +222,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 33.935,
-   "trailingEps": 16.08,
+   "trailingEps": 16.42,
    "quality": {
     "score": 5,
     "max": 5,
@@ -235,27 +235,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "27.7x",
-   "pb": "5.04x",
-   "divYield": 1.36,
-   "fairValue": 645.27,
-   "fairRange": "243.31 - 1,077.48",
+   "pe": "28.2x",
+   "pb": "5.14x",
+   "divYield": 1.34,
+   "fairValue": 651.08,
+   "fairRange": "243.31 - 1,111.74",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 685.21,
+    "fcffDcf": 671.61,
     "rim": 243.31,
     "oj": 782.04,
-    "subIndPe": 736.1,
-    "blWarranted": 459.94,
-    "evEbitda": 1077.48
+    "subIndPe": 756.55,
+    "blWarranted": 467.98,
+    "evEbitda": 1111.74
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 9.43,
-   "wacc": 8.55,
+   "wacc": 8.53,
    "betaAdj": 1.25,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2379": {
    "code": "2379",
@@ -265,12 +265,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 629.0,
-    "baseDate": "2026-12-15",
-    "w1": -13.12,
-    "m1": -17.02,
-    "q1": -10.53,
-    "y1": 22.37
+    "basePrice": 684.0,
+    "baseDate": "2026-12-17",
+    "w1": -1.44,
+    "m1": -4.6,
+    "q1": -4.34,
+    "y1": 33.07
    },
    "analystTarget": 798.61,
    "analystHigh": 950.0,
@@ -279,7 +279,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 39.87,
-   "trailingEps": 28.37,
+   "trailingEps": 30.17,
    "quality": {
     "score": 5,
     "max": 5,
@@ -292,27 +292,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "21.7x",
-   "pb": "5.93x",
-   "divYield": 3.97,
-   "fairValue": 621.46,
+   "pe": "23.1x",
+   "pb": "6.31x",
+   "divYield": 3.74,
+   "fairValue": 616.7,
    "fairRange": "259.00 - 840.39",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 731.27,
+    "fcffDcf": 694.51,
     "rim": 259.0,
     "oj": 840.39,
-    "subIndPe": 611.9,
-    "blWarranted": 525.8,
-    "evEbitda": 664.28
+    "subIndPe": 632.97,
+    "blWarranted": 549.73,
+    "evEbitda": 594.11
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.9,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3034": {
    "code": "3034",
@@ -322,12 +322,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 427.0,
-    "baseDate": "2026-12-15",
-    "w1": -5.22,
-    "m1": -9.92,
-    "q1": -21.07,
-    "y1": 14.02
+    "basePrice": 439.5,
+    "baseDate": "2026-12-17",
+    "w1": -1.01,
+    "m1": -3.62,
+    "q1": -19.36,
+    "y1": 16.58
    },
    "analystTarget": 506.84,
    "analystHigh": 640.0,
@@ -349,26 +349,26 @@
     ]
    },
    "pe": "13.2x",
-   "pb": "3.47x",
-   "divYield": 5.39,
-   "fairValue": 410.23,
-   "fairRange": "256.50 - 484.24",
+   "pb": "3.49x",
+   "divYield": 5.36,
+   "fairValue": 417.46,
+   "fairRange": "256.50 - 498.39",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 449.63,
     "rim": 256.5,
     "oj": 484.24,
-    "subIndPe": 389.29,
-    "blWarranted": 392.17,
-    "evEbitda": 477.08
+    "subIndPe": 400.1,
+    "blWarranted": 407.09,
+    "evEbitda": 498.39
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 8.6,
    "wacc": 8.59,
    "betaAdj": 0.9,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3443": {
    "code": "3443",
@@ -378,12 +378,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 6005.0,
-    "baseDate": "2026-12-15",
-    "w1": -6.03,
-    "m1": -30.26,
-    "q1": -0.5,
-    "y1": 197.28
+    "basePrice": 7020.0,
+    "baseDate": "2026-12-17",
+    "w1": 6.85,
+    "m1": 0.65,
+    "q1": 8.0,
+    "y1": 249.25
    },
    "analystTarget": 8351.2,
    "analystHigh": 12000.0,
@@ -392,7 +392,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 144.623,
-   "trailingEps": 49.42,
+   "trailingEps": 54.36,
    "quality": {
     "score": 5,
     "max": 5,
@@ -405,27 +405,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "121.3x",
-   "pb": "51.16x",
-   "divYield": 0.33,
-   "fairValue": 2512.22,
-   "fairRange": "1,863.10 - 3,447.76",
+   "pe": "133.4x",
+   "pb": "56.27x",
+   "divYield": 0.3,
+   "fairValue": 2532.71,
+   "fairRange": "1,890.06 - 3,447.76",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 2068.29,
+    "fcffDcf": 2067.1,
     "rim": null,
     "oj": 3447.76,
-    "subIndPe": 3162.71,
-    "blWarranted": 1863.1,
-    "evEbitda": 2000.86
+    "subIndPe": 3262.51,
+    "blWarranted": 1890.06,
+    "evEbitda": 1923.82
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 9.74,
    "wacc": 9.73,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3661": {
    "code": "3661",
@@ -435,12 +435,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 4090.0,
-    "baseDate": "2026-12-15",
-    "w1": -1.45,
-    "m1": 1.74,
-    "q1": 21.91,
-    "y1": 35.66
+    "basePrice": 4695.0,
+    "baseDate": "2026-12-17",
+    "w1": 12.86,
+    "m1": 30.6,
+    "q1": 42.49,
+    "y1": 46.72
    },
    "analystTarget": 5588.88,
    "analystHigh": 7699.0,
@@ -449,7 +449,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 208.186,
-   "trailingEps": 89.9,
+   "trailingEps": 98.8,
    "quality": {
     "score": 3,
     "max": 5,
@@ -460,27 +460,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "45.3x",
-   "pb": "5.54x",
-   "divYield": 0.8,
-   "fairValue": 3780.27,
+   "pe": "49.8x",
+   "pb": "6.09x",
+   "divYield": 0.72,
+   "fairValue": 3687.35,
    "fairRange": "1,608.59 - 5,285.90",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 4214.85,
+    "fcffDcf": 3821.95,
     "rim": 1608.59,
     "oj": 5285.9,
-    "subIndPe": 4456.47,
-    "blWarranted": 2536.93,
-    "evEbitda": 4308.53
+    "subIndPe": 4597.08,
+    "blWarranted": 2634.48,
+    "evEbitda": 3818.24
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 8.88,
-   "wacc": 8.88,
+   "wacc": 8.87,
    "betaAdj": 1.15,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3529": {
    "code": "3529",
@@ -490,21 +490,21 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 3215.0,
-    "baseDate": "2026-12-15",
-    "w1": 8.98,
-    "m1": 37.39,
-    "q1": 22.48,
-    "y1": 84.24
+    "basePrice": 3190.0,
+    "baseDate": "2026-12-17",
+    "w1": -0.93,
+    "m1": 46.33,
+    "q1": 17.71,
+    "y1": 87.1
    },
-   "analystTarget": 3686.43,
+   "analystTarget": 3682.86,
    "analystHigh": 4865.0,
    "analystLow": 3000.0,
    "analystCount": 7,
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 45.15,
-   "trailingEps": 31.76,
+   "trailingEps": 34.77,
    "quality": {
     "score": 5,
     "max": 5,
@@ -520,24 +520,24 @@
    "pe": "110.5x",
    "pb": "63.69x",
    "divYield": 0.58,
-   "fairValue": 846.61,
-   "fairRange": "680.60 - 1,099.71",
-   "fairSource": "機構／學術 5 模型（公開財報估算）",
+   "fairValue": 852.01,
+   "fairRange": "710.96 - 1,086.52",
+   "fairSource": "機構／學術 3 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 926.17,
+    "fcffDcf": null,
     "rim": null,
-    "oj": 1099.71,
-    "subIndPe": 790.17,
-    "blWarranted": 680.6,
-    "evEbitda": 703.25
+    "oj": 1086.52,
+    "subIndPe": 805.56,
+    "blWarranted": 710.96,
+    "evEbitda": null
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 8.72,
-   "wacc": 8.72,
+   "wacc": null,
    "betaAdj": 1.12,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6488": {
    "code": "6488",
@@ -547,12 +547,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 473.0,
-    "baseDate": "2026-12-15",
-    "w1": -12.57,
-    "m1": -24.92,
-    "q1": -48.25,
-    "y1": 29.77
+    "basePrice": 528.0,
+    "baseDate": "2026-12-17",
+    "w1": -3.83,
+    "m1": -3.3,
+    "q1": -42.11,
+    "y1": 36.08
    },
    "analystTarget": 917.73,
    "analystHigh": 1800.0,
@@ -561,7 +561,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 30.822,
-   "trailingEps": 19.58,
+   "trailingEps": 21.19,
    "quality": {
     "score": 4,
     "max": 5,
@@ -576,24 +576,24 @@
    "pe": "28.8x",
    "pb": "1.85x",
    "divYield": 1.5,
-   "fairValue": 468.3,
-   "fairRange": "279.25 - 631.89",
+   "fairValue": 464.89,
+   "fairRange": "251.92 - 651.82",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 279.25,
+    "fcffDcf": 251.92,
     "rim": 333.36,
     "oj": 473.19,
-    "subIndPe": 631.89,
-    "blWarranted": 547.75,
-    "evEbitda": 525.95
+    "subIndPe": 651.82,
+    "blWarranted": 564.16,
+    "evEbitda": 457.53
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 9.74,
    "wacc": 8.4,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "5347": {
    "code": "5347",
@@ -603,12 +603,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 106.0,
-    "baseDate": "2026-12-15",
-    "w1": -9.79,
-    "m1": -21.48,
-    "q1": -30.72,
-    "y1": 14.84
+    "basePrice": 114.5,
+    "baseDate": "2026-12-17",
+    "w1": -3.78,
+    "m1": -8.76,
+    "q1": -30.82,
+    "y1": 19.4
    },
    "analystTarget": 168.16,
    "analystHigh": 250.0,
@@ -617,7 +617,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 7.47,
-   "trailingEps": 5.29,
+   "trailingEps": 5.56,
    "quality": {
     "score": 5,
     "max": 5,
@@ -633,24 +633,24 @@
    "pe": "20.8x",
    "pb": "3.15x",
    "divYield": 4.01,
-   "fairValue": 97.74,
-   "fairRange": "56.70 - 159.90",
+   "fairValue": 98.05,
+   "fairRange": "56.70 - 160.22",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 94.66,
+    "fcffDcf": 90.54,
     "rim": 56.7,
     "oj": 97.19,
-    "subIndPe": 103.02,
-    "blWarranted": 96.56,
-    "evEbitda": 159.9
+    "subIndPe": 106.17,
+    "blWarranted": 98.81,
+    "evEbitda": 160.22
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 9.7,
-   "wacc": 8.51,
+   "wacc": 8.47,
    "betaAdj": 1.29,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3374": {
    "code": "3374",
@@ -660,12 +660,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 245.5,
-    "baseDate": "2026-12-15",
-    "w1": -22.43,
-    "m1": -52.7,
-    "q1": -39.9,
-    "y1": 85.98
+    "basePrice": 279.0,
+    "baseDate": "2026-12-17",
+    "w1": -14.02,
+    "m1": -33.73,
+    "q1": -34.97,
+    "y1": 112.98
    },
    "analystTarget": 278.5,
    "analystHigh": 357.0,
@@ -674,7 +674,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 9.625,
-   "trailingEps": 7.39,
+   "trailingEps": 6.99,
    "quality": {
     "score": 5,
     "max": 5,
@@ -690,24 +690,24 @@
    "pe": "36.2x",
    "pb": "6.58x",
    "divYield": 0.98,
-   "fairValue": 124.15,
-   "fairRange": "77.82 - 170.59",
+   "fairValue": 127.76,
+   "fairRange": "77.82 - 173.33",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 142.03,
+    "fcffDcf": 151.32,
     "rim": 77.82,
     "oj": 139.35,
-    "subIndPe": 113.55,
-    "blWarranted": 113.5,
-    "evEbitda": 170.59
+    "subIndPe": 117.44,
+    "blWarranted": 116.94,
+    "evEbitda": 173.33
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 9.04,
    "wacc": 8.4,
    "betaAdj": 1.18,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2408": {
    "code": "2408",
@@ -717,12 +717,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 278.5,
-    "baseDate": "2026-12-15",
-    "w1": -15.22,
-    "m1": -26.13,
-    "q1": -40.17,
-    "y1": 76.27
+    "basePrice": 308.0,
+    "baseDate": "2026-12-17",
+    "w1": -5.23,
+    "m1": -6.38,
+    "q1": -36.89,
+    "y1": 87.23
    },
    "analystTarget": 596.14,
    "analystHigh": 800.0,
@@ -731,7 +731,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 123.168,
-   "trailingEps": 50.82,
+   "trailingEps": 54.74,
    "quality": {
     "score": 5,
     "max": 5,
@@ -744,27 +744,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "5.5x",
-   "pb": "2.34x",
-   "divYield": 0.48,
-   "fairValue": 2386.27,
-   "fairRange": "2,012.08 - 2,942.52",
+   "pe": "5.9x",
+   "pb": "2.52x",
+   "divYield": 0.45,
+   "fairValue": 2368.0,
+   "fairRange": "2,042.55 - 2,942.52",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 2314.65,
+    "fcffDcf": 2175.31,
     "rim": null,
     "oj": 2942.52,
-    "subIndPe": 2489.43,
-    "blWarranted": 2012.08,
-    "evEbitda": 2204.26
+    "subIndPe": 2550.57,
+    "blWarranted": 2069.23,
+    "evEbitda": 2042.55
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.5x",
+   "peerPe": "15.9x",
    "costOfEquity": 9.74,
    "wacc": 9.71,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2344": {
    "code": "2344",
@@ -774,12 +774,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 93.5,
-    "baseDate": "2026-12-15",
-    "w1": -15.77,
-    "m1": -25.2,
-    "q1": -41.38,
-    "y1": 32.44
+    "basePrice": 103.5,
+    "baseDate": "2026-12-17",
+    "w1": -5.05,
+    "m1": -6.33,
+    "q1": -39.12,
+    "y1": 40.05
    },
    "analystTarget": 205.88,
    "analystHigh": 360.0,
@@ -801,27 +801,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "6.0x",
-   "pb": "2.03x",
-   "divYield": 0.53,
-   "fairValue": 921.31,
+   "pe": "6.6x",
+   "pb": "2.23x",
+   "divYield": 0.49,
+   "fairValue": 931.79,
    "fairRange": "752.89 - 1,177.35",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 752.89,
     "rim": null,
     "oj": 1177.35,
-    "subIndPe": 1061.17,
-    "blWarranted": 794.39,
-    "evEbitda": 832.33
+    "subIndPe": 1087.24,
+    "blWarranted": 814.59,
+    "evEbitda": 828.41
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.5x",
+   "peerPe": "15.9x",
    "costOfEquity": 9.74,
    "wacc": 9.63,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3006": {
    "code": "3006",
@@ -831,12 +831,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 168.0,
-    "baseDate": "2026-12-15",
-    "w1": -16.0,
-    "m1": -28.05,
-    "q1": -36.36,
-    "y1": 114.56
+    "basePrice": 189.5,
+    "baseDate": "2026-12-17",
+    "w1": -4.05,
+    "m1": -11.03,
+    "q1": -31.96,
+    "y1": 131.95
    },
    "analystTarget": 294.0,
    "analystHigh": 294.0,
@@ -845,7 +845,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 117.565,
-   "trailingEps": 67.58,
+   "trailingEps": 66.98,
    "quality": {
     "score": 5,
     "max": 5,
@@ -858,27 +858,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "2.4x",
-   "pb": "1.57x",
-   "divYield": 0.6,
-   "fairValue": 1703.08,
-   "fairRange": "1,433.29 - 1,851.58",
+   "pe": "2.6x",
+   "pb": "1.72x",
+   "divYield": 0.54,
+   "fairValue": 1722.02,
+   "fairRange": "1,468.49 - 1,851.58",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 1737.46,
+    "fcffDcf": 1752.18,
     "rim": null,
     "oj": 1851.58,
-    "subIndPe": 1433.29,
-    "blWarranted": 1772.17,
-    "evEbitda": 1682.74
+    "subIndPe": 1468.49,
+    "blWarranted": 1800.75,
+    "evEbitda": 1689.35
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.5x",
+   "peerPe": "15.9x",
    "costOfEquity": 9.74,
    "wacc": 9.71,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "8299": {
    "code": "8299",
@@ -888,12 +888,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 1420.0,
-    "baseDate": "2026-12-15",
-    "w1": -14.46,
-    "m1": -13.41,
-    "q1": -26.04,
-    "y1": 35.89
+    "basePrice": 1560.0,
+    "baseDate": "2026-12-17",
+    "w1": -6.31,
+    "m1": 1.63,
+    "q1": -20.81,
+    "y1": 42.47
    },
    "analystTarget": 2252.85,
    "analystHigh": 3300.0,
@@ -915,24 +915,24 @@
    "pe": "4.5x",
    "pb": "2.89x",
    "divYield": 1.49,
-   "fairValue": 3252.87,
-   "fairRange": "2,666.07 - 4,039.17",
+   "fairValue": 3297.06,
+   "fairRange": "2,666.07 - 4,082.76",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 2666.07,
     "rim": null,
     "oj": 2818.55,
-    "subIndPe": 3200.48,
-    "blWarranted": 4039.17,
-    "evEbitda": 3456.07
+    "subIndPe": 3279.09,
+    "blWarranted": 4082.76,
+    "evEbitda": 3634.51
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.5x",
+   "peerPe": "15.9x",
    "costOfEquity": 9.74,
    "wacc": 9.54,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6770": {
    "code": "6770",
@@ -942,12 +942,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 44.2,
-    "baseDate": "2026-12-15",
-    "w1": -13.67,
-    "m1": -22.46,
-    "q1": -33.93,
-    "y1": 30.77
+    "basePrice": 48.2,
+    "baseDate": "2026-12-17",
+    "w1": -5.3,
+    "m1": -6.41,
+    "q1": -32.3,
+    "y1": 38.51
    },
    "analystTarget": 91.32,
    "analystHigh": 125.0,
@@ -969,26 +969,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "8.9x",
-   "pb": "1.55x",
-   "fairValue": 108.88,
-   "fairRange": "55.65 - 148.16",
+   "pe": "9.6x",
+   "pb": "1.66x",
+   "fairValue": 110.58,
+   "fairRange": "55.65 - 149.26",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 55.65,
     "rim": 73.99,
     "oj": 148.16,
-    "subIndPe": 145.68,
-    "blWarranted": 117.06,
-    "evEbitda": 98.51
+    "subIndPe": 149.26,
+    "blWarranted": 119.88,
+    "evEbitda": 103.25
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.5x",
+   "peerPe": "15.9x",
    "costOfEquity": 9.74,
    "wacc": 9.0,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6239": {
    "code": "6239",
@@ -998,12 +998,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 179.5,
-    "baseDate": "2026-12-15",
-    "w1": -12.65,
-    "m1": -28.63,
-    "q1": -33.02,
-    "y1": 15.43
+    "basePrice": 192.5,
+    "baseDate": "2026-12-17",
+    "w1": -6.1,
+    "m1": -10.26,
+    "q1": -29.87,
+    "y1": 18.83
    },
    "analystTarget": 329.11,
    "analystHigh": 500.0,
@@ -1025,27 +1025,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "15.3x",
-   "pb": "2.30x",
-   "divYield": 2.51,
-   "fairValue": 337.97,
-   "fairRange": "143.35 - 755.77",
+   "pe": "15.7x",
+   "pb": "2.36x",
+   "divYield": 2.44,
+   "fairValue": 342.24,
+   "fairRange": "143.35 - 752.04",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 456.72,
     "rim": 143.35,
     "oj": 286.73,
-    "subIndPe": 365.05,
-    "blWarranted": 248.17,
-    "evEbitda": 755.77
+    "subIndPe": 375.19,
+    "blWarranted": 253.85,
+    "evEbitda": 752.04
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 9.74,
    "wacc": 8.86,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3260": {
    "code": "3260",
@@ -1055,12 +1055,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 264.5,
-    "baseDate": "2026-12-15",
-    "w1": -2.76,
-    "m1": -12.42,
-    "q1": -31.92,
-    "y1": 47.35
+    "basePrice": 298.5,
+    "baseDate": "2026-12-17",
+    "w1": 8.15,
+    "m1": 8.55,
+    "q1": -24.43,
+    "y1": 51.91
    },
    "analystTarget": 455.0,
    "analystHigh": 455.0,
@@ -1069,7 +1069,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 44.33,
-   "trailingEps": 111.59,
+   "trailingEps": 122.55,
    "quality": {
     "score": 2,
     "max": 5,
@@ -1082,24 +1082,24 @@
    "pe": "2.7x",
    "pb": "1.97x",
    "divYield": 5.85,
-   "fairValue": 577.17,
-   "fairRange": "497.45 - 680.93",
+   "fairValue": 587.95,
+   "fairRange": "511.27 - 721.87",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 663.31,
+    "fcffDcf": 655.85,
     "rim": null,
     "oj": 530.93,
-    "subIndPe": 497.45,
-    "blWarranted": 565.26,
-    "evEbitda": 680.93
+    "subIndPe": 511.27,
+    "blWarranted": 586.99,
+    "evEbitda": 721.87
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.02,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2458": {
    "code": "2458",
@@ -1109,12 +1109,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 104.5,
-    "baseDate": "2026-12-15",
-    "w1": -0.48,
-    "m1": -12.18,
-    "q1": -16.4,
-    "y1": -14.34
+    "basePrice": 105.5,
+    "baseDate": "2026-12-17",
+    "w1": 1.93,
+    "m1": -9.05,
+    "q1": -18.22,
+    "y1": -14.57
    },
    "analystTarget": 143.0,
    "analystHigh": 180.0,
@@ -1123,7 +1123,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 7.253,
-   "trailingEps": 8.53,
+   "trailingEps": 8.65,
    "quality": {
     "score": 4,
     "max": 5,
@@ -1135,27 +1135,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "12.2x",
-   "pb": "2.94x",
-   "divYield": 6.77,
-   "fairValue": 81.46,
+   "pe": "12.4x",
+   "pb": "2.99x",
+   "divYield": 6.67,
+   "fairValue": 82.21,
    "fairRange": "59.85 - 97.19",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 73.89,
+    "fcffDcf": 72.91,
     "rim": 59.85,
     "oj": 97.19,
-    "subIndPe": 81.39,
-    "blWarranted": 88.89,
-    "evEbitda": 75.24
+    "subIndPe": 83.65,
+    "blWarranted": 92.41,
+    "evEbitda": 71.42
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "16.0x",
+   "peerPe": "16.5x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.81,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2317": {
    "code": "2317",
@@ -1165,12 +1165,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 206.0,
-    "baseDate": "2026-12-15",
-    "w1": -5.07,
-    "m1": -14.52,
-    "q1": -16.43,
-    "y1": -5.5
+    "basePrice": 215.5,
+    "baseDate": "2026-12-17",
+    "w1": 1.17,
+    "m1": -1.6,
+    "q1": -13.97,
+    "y1": -0.46
    },
    "analystTarget": 340.9,
    "analystHigh": 435.0,
@@ -1190,27 +1190,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "12.5x",
-   "pb": "1.46x",
-   "divYield": 3.48,
-   "fairValue": 350.3,
-   "fairRange": "223.48 - 557.11",
+   "pe": "12.8x",
+   "pb": "1.51x",
+   "divYield": 3.38,
+   "fairValue": 355.68,
+   "fairRange": "225.88 - 557.11",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 557.11,
     "rim": 225.88,
     "oj": 390.14,
-    "subIndPe": 223.48,
-    "blWarranted": 295.06,
-    "evEbitda": 381.36
+    "subIndPe": 231.75,
+    "blWarranted": 305.54,
+    "evEbitda": 398.47
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.93,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2382": {
    "code": "2382",
@@ -1220,12 +1220,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 258.5,
-    "baseDate": "2026-12-15",
-    "w1": -3.0,
-    "m1": -6.51,
-    "q1": -22.37,
-    "y1": -5.31
+    "basePrice": 273.5,
+    "baseDate": "2026-12-17",
+    "w1": 2.05,
+    "m1": 4.19,
+    "q1": -20.49,
+    "y1": 3.21
    },
    "analystTarget": 391.85,
    "analystHigh": 626.0,
@@ -1234,7 +1234,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 32.312,
-   "trailingEps": 22.06,
+   "trailingEps": 22.53,
    "quality": {
     "score": 3,
     "max": 5,
@@ -1245,27 +1245,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "10.6x",
-   "pb": "3.08x",
-   "divYield": 6.03,
-   "fairValue": 429.45,
+   "pe": "10.8x",
+   "pb": "3.14x",
+   "divYield": 5.91,
+   "fairValue": 437.83,
    "fairRange": "268.18 - 614.82",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 551.18,
+    "fcffDcf": 537.13,
     "rim": 268.18,
     "oj": 614.82,
-    "subIndPe": 310.15,
-    "blWarranted": 383.24,
-    "evEbitda": 356.96
+    "subIndPe": 349.25,
+    "blWarranted": 396.03,
+    "evEbitda": 370.53
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.89,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3231": {
    "code": "3231",
@@ -1275,12 +1275,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 141.0,
-    "baseDate": "2026-12-15",
-    "w1": -11.32,
-    "m1": -17.54,
-    "q1": -22.74,
-    "y1": 1.44
+    "basePrice": 142.5,
+    "baseDate": "2026-12-17",
+    "w1": -8.95,
+    "m1": -9.24,
+    "q1": -23.59,
+    "y1": 3.26
    },
    "analystTarget": 294.12,
    "analystHigh": 400.0,
@@ -1300,27 +1300,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "9.5x",
-   "pb": "1.81x",
-   "divYield": 3.9,
-   "fairValue": 553.39,
+   "pe": "9.6x",
+   "pb": "1.84x",
+   "divYield": 3.85,
+   "fairValue": 583.8,
    "fairRange": "214.61 - 1,322.18",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 1322.18,
     "rim": 214.61,
     "oj": 707.24,
-    "subIndPe": 365.5,
-    "blWarranted": 349.81,
-    "evEbitda": 629.89
+    "subIndPe": 392.01,
+    "blWarranted": 362.51,
+    "evEbitda": 683.86
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.89,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6669": {
    "code": "6669",
@@ -1330,12 +1330,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 1370.0,
-    "baseDate": "2026-12-15",
-    "w1": -8.97,
-    "m1": -16.21,
-    "q1": -40.82,
-    "y1": -1.77
+    "basePrice": 1575.0,
+    "baseDate": "2026-12-17",
+    "w1": 6.42,
+    "m1": 8.62,
+    "q1": -26.23,
+    "y1": 12.52
    },
    "analystTarget": 2652.82,
    "analystHigh": 4000.0,
@@ -1344,7 +1344,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 199.284,
-   "trailingEps": 112.18,
+   "trailingEps": 123.24,
    "quality": {
     "score": 3,
     "max": 5,
@@ -1355,27 +1355,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "12.1x",
-   "pb": "4.26x",
-   "divYield": 11.99,
-   "fairValue": 3656.54,
-   "fairRange": "2,522.81 - 5,242.72",
+   "pe": "13.3x",
+   "pb": "4.68x",
+   "divYield": 10.91,
+   "fairValue": 3586.25,
+   "fairRange": "2,360.42 - 5,242.72",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 4893.48,
+    "fcffDcf": 4366.54,
     "rim": null,
     "oj": 5242.72,
-    "subIndPe": 2707.03,
-    "blWarranted": 2526.17,
-    "evEbitda": 2522.81
+    "subIndPe": 2897.75,
+    "blWarranted": 2618.65,
+    "evEbitda": 2360.42
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.04,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2356": {
    "code": "2356",
@@ -1385,12 +1385,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 38.7,
-    "baseDate": "2026-12-15",
-    "w1": -5.84,
-    "m1": -15.96,
-    "q1": -36.03,
-    "y1": -8.94
+    "basePrice": 40.25,
+    "baseDate": "2026-12-17",
+    "w1": -2.31,
+    "m1": -5.85,
+    "q1": -34.55,
+    "y1": -4.96
    },
    "analystTarget": 58.85,
    "analystHigh": 65.0,
@@ -1409,27 +1409,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "12.7x",
-   "pb": "1.72x",
-   "divYield": 5.17,
-   "fairValue": 50.55,
-   "fairRange": "31.99 - 66.10",
+   "pe": "13.1x",
+   "pb": "1.77x",
+   "divYield": 5.02,
+   "fairValue": 52.08,
+   "fairRange": "35.50 - 66.10",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 60.69,
     "rim": 35.5,
     "oj": 66.1,
-    "subIndPe": 44.83,
-    "blWarranted": 48.44,
-    "evEbitda": 31.99
+    "subIndPe": 48.28,
+    "blWarranted": 50.19,
+    "evEbitda": 38.05
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.5x",
+   "peerPe": "9.7x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.99,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2376": {
    "code": "2376",
@@ -1439,12 +1439,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 204.0,
-    "baseDate": "2026-12-15",
-    "w1": -17.74,
-    "m1": -28.17,
-    "q1": -40.52,
-    "y1": -13.38
+    "basePrice": 238.5,
+    "baseDate": "2026-12-17",
+    "w1": 1.92,
+    "m1": -13.11,
+    "q1": -32.82,
+    "y1": 1.06
    },
    "analystTarget": 391.08,
    "analystHigh": 492.0,
@@ -1452,7 +1452,7 @@
    "analystCount": 12,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 39.55,
+   "forwardEps": 39.057,
    "trailingEps": 31.85,
    "quality": {
     "score": 2,
@@ -1463,27 +1463,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "5.8x",
-   "pb": "1.85x",
-   "divYield": 5.88,
-   "fairValue": 358.14,
-   "fairRange": "246.15 - 521.01",
+   "pe": "6.3x",
+   "pb": "2.01x",
+   "divYield": 5.42,
+   "fairValue": 362.33,
+   "fairRange": "248.61 - 521.01",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 357.83,
     "rim": 299.05,
     "oj": 521.01,
-    "subIndPe": 255.59,
-    "blWarranted": 380.04,
-    "evEbitda": 246.15
+    "subIndPe": 262.71,
+    "blWarranted": 391.34,
+    "evEbitda": 248.61
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.04,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2357": {
    "code": "2357",
@@ -1493,12 +1493,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 713.0,
-    "baseDate": "2026-12-15",
-    "w1": -7.16,
-    "m1": -19.16,
-    "q1": -23.17,
-    "y1": 21.67
+    "basePrice": 748.0,
+    "baseDate": "2026-12-17",
+    "w1": -2.6,
+    "m1": -9.44,
+    "q1": -21.1,
+    "y1": 29.64
    },
    "analystTarget": 1021.54,
    "analystHigh": 1200.0,
@@ -1507,7 +1507,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 80.629,
-   "trailingEps": 82.78,
+   "trailingEps": 82.46,
    "quality": {
     "score": 2,
     "max": 5,
@@ -1517,27 +1517,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "8.6x",
-   "pb": "1.51x",
-   "divYield": 5.89,
-   "fairValue": 733.17,
-   "fairRange": "366.52 - 929.52",
+   "pe": "8.8x",
+   "pb": "1.56x",
+   "divYield": 5.7,
+   "fairValue": 745.83,
+   "fairRange": "411.16 - 930.41",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 654.81,
+    "fcffDcf": 657.87,
     "rim": 758.52,
     "oj": 929.52,
-    "subIndPe": 543.74,
-    "blWarranted": 902.81,
-    "evEbitda": 366.52
+    "subIndPe": 554.05,
+    "blWarranted": 930.41,
+    "evEbitda": 411.16
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.86,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2301": {
    "code": "2301",
@@ -1547,12 +1547,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 186.0,
-    "baseDate": "2026-12-15",
-    "w1": -11.43,
-    "m1": -19.65,
-    "q1": -32.12,
-    "y1": 22.77
+    "basePrice": 207.0,
+    "baseDate": "2026-12-17",
+    "w1": -1.9,
+    "m1": 0.0,
+    "q1": -25.54,
+    "y1": 33.98
    },
    "analystTarget": 313.08,
    "analystHigh": 400.0,
@@ -1573,27 +1573,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "19.0x",
-   "pb": "4.33x",
-   "divYield": 2.69,
-   "fairValue": 236.44,
+   "pe": "19.9x",
+   "pb": "4.53x",
+   "divYield": 2.57,
+   "fairValue": 242.08,
    "fairRange": "108.01 - 349.99",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 329.77,
+    "fcffDcf": 329.89,
     "rim": 108.01,
     "oj": 349.99,
-    "subIndPe": 188.23,
-    "blWarranted": 197.05,
-    "evEbitda": 166.94
+    "subIndPe": 202.71,
+    "blWarranted": 203.73,
+    "evEbitda": 184.44
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.5x",
+   "peerPe": "9.7x",
    "costOfEquity": 8.79,
    "wacc": 8.4,
    "betaAdj": 1.14,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2308": {
    "code": "2308",
@@ -1603,12 +1603,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 919.0,
-    "baseDate": "2026-12-15",
-    "w1": -14.51,
-    "m1": -25.89,
-    "q1": -44.97,
-    "y1": 2.0
+    "basePrice": 1010.0,
+    "baseDate": "2026-12-17",
+    "w1": -3.35,
+    "m1": -4.27,
+    "q1": -40.06,
+    "y1": 13.48
    },
    "analystTarget": 2169.48,
    "analystHigh": 4120.0,
@@ -1630,27 +1630,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "27.6x",
-   "pb": "7.50x",
-   "divYield": 1.26,
-   "fairValue": 1044.3,
-   "fairRange": "651.69 - 1,400.32",
+   "pe": "29.2x",
+   "pb": "7.93x",
+   "divYield": 1.19,
+   "fairValue": 1056.25,
+   "fairRange": "674.59 - 1,400.32",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 1400.32,
     "rim": null,
     "oj": 1326.35,
-    "subIndPe": 651.69,
-    "blWarranted": 853.14,
-    "evEbitda": 976.52
+    "subIndPe": 674.59,
+    "blWarranted": 867.4,
+    "evEbitda": 1013.61
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 9.67,
    "wacc": 9.37,
    "betaAdj": 1.29,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2395": {
    "code": "2395",
@@ -1660,12 +1660,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 660.0,
-    "baseDate": "2026-12-15",
-    "w1": 0.92,
-    "m1": 8.55,
-    "q1": -3.65,
-    "y1": 140.88
+    "basePrice": 720.0,
+    "baseDate": "2026-12-17",
+    "w1": 6.82,
+    "m1": 27.66,
+    "q1": 4.96,
+    "y1": 163.25
    },
    "analystTarget": 731.24,
    "analystHigh": 830.0,
@@ -1673,8 +1673,8 @@
    "analystCount": 17,
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 25.675,
-   "trailingEps": 21.59,
+   "forwardEps": 25.85,
+   "trailingEps": 19.65,
    "quality": {
     "score": 5,
     "max": 5,
@@ -1687,27 +1687,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "33.4x",
-   "pb": "9.16x",
-   "divYield": 1.69,
-   "fairValue": 299.65,
-   "fairRange": "178.44 - 434.57",
+   "pe": "34.8x",
+   "pb": "9.53x",
+   "divYield": 1.62,
+   "fairValue": 316.01,
+   "fairRange": "184.84 - 434.57",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 351.64,
+    "fcffDcf": 388.77,
     "rim": 184.84,
     "oj": 434.57,
-    "subIndPe": 212.3,
-    "blWarranted": 318.45,
-    "evEbitda": 178.44
+    "subIndPe": 228.42,
+    "blWarranted": 331.35,
+    "evEbitda": 215.2
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.5x",
+   "peerPe": "9.7x",
    "costOfEquity": 8.6,
-   "wacc": 8.42,
+   "wacc": 8.44,
    "betaAdj": 0.91,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2324": {
    "code": "2324",
@@ -1717,12 +1717,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 23.35,
-    "baseDate": "2026-12-15",
-    "w1": -8.61,
-    "m1": -22.43,
-    "q1": -36.81,
-    "y1": -20.58
+    "basePrice": 24.5,
+    "baseDate": "2026-12-17",
+    "w1": -2.58,
+    "m1": -13.73,
+    "q1": -34.49,
+    "y1": -17.09
    },
    "analystTarget": 37.25,
    "analystHigh": 55.0,
@@ -1741,27 +1741,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "11.2x",
-   "pb": "0.73x",
-   "divYield": 4.71,
-   "fairValue": 26.77,
-   "fairRange": "3.78 - 39.30",
+   "pe": "11.7x",
+   "pb": "0.76x",
+   "divYield": 4.52,
+   "fairValue": 27.14,
+   "fairRange": "6.16 - 40.48",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 9.3,
     "rim": 37.45,
     "oj": 34.43,
-    "subIndPe": 18.42,
-    "blWarranted": 39.3,
-    "evEbitda": 3.78
+    "subIndPe": 18.77,
+    "blWarranted": 40.48,
+    "evEbitda": 6.16
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.88,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2353": {
    "code": "2353",
@@ -1771,12 +1771,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 26.7,
-    "baseDate": "2026-12-15",
-    "w1": -5.15,
-    "m1": -9.8,
-    "q1": -13.59,
-    "y1": 0.95
+    "basePrice": 28.2,
+    "baseDate": "2026-12-17",
+    "w1": -0.18,
+    "m1": -3.26,
+    "q1": -12.96,
+    "y1": 8.25
    },
    "analystTarget": 29.88,
    "analystHigh": 39.0,
@@ -1785,7 +1785,7 @@
    "consensusLabel": "持有",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 1.965,
-   "trailingEps": 2.01,
+   "trailingEps": 2.13,
    "quality": {
     "score": 1,
     "max": 5,
@@ -1794,27 +1794,27 @@
      "獲利為正"
     ]
    },
-   "pe": "13.2x",
-   "pb": "1.00x",
-   "divYield": 4.87,
-   "fairValue": 21.07,
-   "fairRange": "10.48 - 29.80",
+   "pe": "14.0x",
+   "pb": "1.06x",
+   "divYield": 4.59,
+   "fairValue": 21.12,
+   "fairRange": "10.91 - 30.68",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 15.29,
+    "fcffDcf": 14.02,
     "rim": 29.59,
     "oj": 22.88,
-    "subIndPe": 13.05,
-    "blWarranted": 29.8,
-    "evEbitda": 10.48
+    "subIndPe": 13.38,
+    "blWarranted": 30.68,
+    "evEbitda": 10.91
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.5x",
+   "peerPe": "9.7x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.85,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "4938": {
    "code": "4938",
@@ -1824,12 +1824,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 78.8,
-    "baseDate": "2026-12-15",
-    "w1": -6.52,
-    "m1": -11.56,
-    "q1": -10.76,
-    "y1": 11.77
+    "basePrice": 81.3,
+    "baseDate": "2026-12-17",
+    "w1": -2.17,
+    "m1": -2.98,
+    "q1": -10.07,
+    "y1": 17.49
    },
    "analystTarget": 98.0,
    "analystHigh": 120.0,
@@ -1848,27 +1848,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "13.8x",
-   "pb": "0.95x",
-   "divYield": 5.09,
-   "fairValue": 138.41,
-   "fairRange": "98.74 - 166.60",
+   "pe": "13.9x",
+   "pb": "0.96x",
+   "divYield": 5.03,
+   "fairValue": 141.71,
+   "fairRange": "98.74 - 167.59",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 166.6,
     "rim": 98.74,
     "oj": 152.89,
-    "subIndPe": 114.59,
-    "blWarranted": 134.01,
-    "evEbitda": 161.65
+    "subIndPe": 123.43,
+    "blWarranted": 139.17,
+    "evEbitda": 167.59
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2345": {
    "code": "2345",
@@ -1878,12 +1878,12 @@
    "sector": "Technology",
    "industry": "Communication Equipment",
    "perf": {
-    "basePrice": 1585.0,
-    "baseDate": "2026-12-15",
-    "w1": 4.97,
-    "m1": 4.28,
-    "q1": -13.86,
-    "y1": 36.64
+    "basePrice": 1830.0,
+    "baseDate": "2026-12-17",
+    "w1": 8.61,
+    "m1": 37.59,
+    "q1": 1.67,
+    "y1": 54.43
    },
    "analystTarget": 2930.61,
    "analystHigh": 3700.0,
@@ -1892,7 +1892,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 117.119,
-   "trailingEps": 72.25,
+   "trailingEps": 77.49,
    "quality": {
     "score": 3,
     "max": 5,
@@ -1903,27 +1903,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "21.7x",
-   "pb": "10.80x",
-   "divYield": 0.95,
-   "fairValue": 1947.97,
-   "fairRange": "1,408.09 - 2,712.15",
+   "pe": "23.3x",
+   "pb": "11.59x",
+   "divYield": 0.88,
+   "fairValue": 1942.47,
+   "fairRange": "1,370.16 - 2,712.15",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 2472.25,
+    "fcffDcf": 2311.19,
     "rim": null,
     "oj": 2712.15,
-    "subIndPe": 1541.59,
-    "blWarranted": 1422.69,
-    "evEbitda": 1408.09
+    "subIndPe": 1640.14,
+    "blWarranted": 1475.46,
+    "evEbitda": 1370.16
    },
    "peerGroup": "Technology",
-   "peerPe": "12.5x",
+   "peerPe": "13.3x",
    "costOfEquity": 8.6,
-   "wacc": 8.46,
+   "wacc": 8.45,
    "betaAdj": 0.83,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "5388": {
    "code": "5388",
@@ -1933,12 +1933,12 @@
    "sector": "Technology",
    "industry": "Communication Equipment",
    "perf": {
-    "basePrice": 72.0,
-    "baseDate": "2026-12-15",
-    "w1": 4.8,
-    "m1": 1.55,
-    "q1": 0.0,
-    "y1": -10.67
+    "basePrice": 75.1,
+    "baseDate": "2026-12-17",
+    "w1": 4.45,
+    "m1": 6.68,
+    "q1": 1.62,
+    "y1": -6.24
    },
    "analystTarget": 105.0,
    "analystHigh": 107.0,
@@ -1957,27 +1957,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "13.8x",
-   "pb": "1.29x",
-   "divYield": 3.47,
-   "fairValue": 117.51,
+   "pe": "14.2x",
+   "pb": "1.33x",
+   "divYield": 3.37,
+   "fairValue": 120.12,
    "fairRange": "80.55 - 158.48",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 158.48,
     "rim": 80.55,
     "oj": 124.53,
-    "subIndPe": 99.56,
-    "blWarranted": 104.84,
-    "evEbitda": 133.15
+    "subIndPe": 105.56,
+    "blWarranted": 108.67,
+    "evEbitda": 140.74
    },
    "peerGroup": "Technology",
-   "peerPe": "13.0x",
+   "peerPe": "13.5x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.81,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6285": {
    "code": "6285",
@@ -1987,12 +1987,12 @@
    "sector": "Technology",
    "industry": "Communication Equipment",
    "perf": {
-    "basePrice": 211.5,
-    "baseDate": "2026-12-15",
-    "w1": 4.7,
-    "m1": 9.3,
-    "q1": -4.73,
-    "y1": 109.41
+    "basePrice": 255.5,
+    "baseDate": "2026-12-17",
+    "w1": 21.09,
+    "m1": 38.86,
+    "q1": 12.8,
+    "y1": 152.97
    },
    "analystTarget": 256.83,
    "analystHigh": 380.0,
@@ -2001,7 +2001,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 15.278,
-   "trailingEps": 11.96,
+   "trailingEps": 13.15,
    "quality": {
     "score": 3,
     "max": 5,
@@ -2012,27 +2012,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "17.5x",
-   "pb": "2.64x",
-   "divYield": 2.03,
-   "fairValue": 166.67,
-   "fairRange": "133.78 - 208.39",
+   "pe": "19.2x",
+   "pb": "2.90x",
+   "divYield": 1.85,
+   "fairValue": 164.39,
+   "fairRange": "138.74 - 208.39",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 172.36,
+    "fcffDcf": 151.92,
     "rim": 138.74,
     "oj": 208.39,
-    "subIndPe": 133.78,
-    "blWarranted": 166.89,
-    "evEbitda": 173.82
+    "subIndPe": 141.88,
+    "blWarranted": 171.91,
+    "evEbitda": 163.1
    },
    "peerGroup": "Technology",
-   "peerPe": "12.5x",
+   "peerPe": "13.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.1,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2412": {
    "code": "2412",
@@ -2042,12 +2042,12 @@
    "sector": "Communication Services",
    "industry": "Telecom Services",
    "perf": {
-    "basePrice": 172.5,
-    "baseDate": "2026-12-15",
-    "w1": 4.86,
-    "m1": 4.55,
-    "q1": 20.21,
-    "y1": 32.18
+    "basePrice": 172.0,
+    "baseDate": "2026-12-17",
+    "w1": 1.78,
+    "m1": 4.56,
+    "q1": 18.62,
+    "y1": 32.82
    },
    "analystTarget": 146.67,
    "analystHigh": 160.0,
@@ -2069,27 +2069,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "31.6x",
-   "pb": "3.54x",
-   "divYield": 3.01,
-   "fairValue": 79.08,
-   "fairRange": "61.79 - 112.76",
+   "pe": "31.8x",
+   "pb": "3.56x",
+   "divYield": 3.0,
+   "fairValue": 79.34,
+   "fairRange": "61.79 - 112.28",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 74.67,
     "rim": 61.79,
     "oj": 72.83,
-    "subIndPe": 95.82,
-    "blWarranted": 72.31,
-    "evEbitda": 112.76
+    "subIndPe": 95.36,
+    "blWarranted": 73.91,
+    "evEbitda": 112.28
    },
    "peerGroup": "Telecom Services",
-   "peerPe": "22.3x",
+   "peerPe": "22.2x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "4904": {
    "code": "4904",
@@ -2099,12 +2099,12 @@
    "sector": "Communication Services",
    "industry": "Telecom Services",
    "perf": {
-    "basePrice": 107.5,
-    "baseDate": "2026-12-15",
-    "w1": 2.87,
-    "m1": -1.83,
-    "q1": 0.94,
-    "y1": 21.74
+    "basePrice": 103.5,
+    "baseDate": "2026-12-17",
+    "w1": -1.43,
+    "m1": -4.61,
+    "q1": -2.82,
+    "y1": 18.02
    },
    "analystTarget": 111.75,
    "analystHigh": 125.0,
@@ -2112,7 +2112,7 @@
    "analystCount": 4,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 4.596,
+   "forwardEps": 4.65,
    "trailingEps": 4.15,
    "quality": {
     "score": 5,
@@ -2126,27 +2126,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "25.7x",
-   "pb": "4.32x",
-   "divYield": 3.54,
-   "fairValue": 72.14,
-   "fairRange": "39.53 - 188.30",
+   "pe": "24.9x",
+   "pb": "4.18x",
+   "divYield": 3.66,
+   "fairValue": 72.76,
+   "fairRange": "39.53 - 186.67",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 53.31,
     "rim": 39.53,
     "oj": 68.14,
-    "subIndPe": 188.3,
-    "blWarranted": 53.5,
-    "evEbitda": 166.8
+    "subIndPe": 186.67,
+    "blWarranted": 54.74,
+    "evEbitda": 165.25
    },
    "peerGroup": "Telecom Services",
-   "peerPe": "31.4x",
+   "peerPe": "31.2x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2327": {
    "code": "2327",
@@ -2156,21 +2156,21 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 330.0,
-    "baseDate": "2026-12-15",
-    "w1": -7.82,
-    "m1": -19.71,
-    "q1": -38.55,
-    "y1": 47.98
+    "basePrice": 342.0,
+    "baseDate": "2026-12-17",
+    "w1": -6.94,
+    "m1": -5.26,
+    "q1": -35.35,
+    "y1": 54.75
    },
-   "analystTarget": 893.47,
+   "analystTarget": 853.47,
    "analystHigh": 1310.0,
    "analystLow": 318.0,
    "analystCount": 15,
-   "consensusLabel": null,
+   "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 32.548,
-   "trailingEps": 17.55,
+   "forwardEps": 32.076,
+   "trailingEps": 17.9,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2183,27 +2183,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.8x",
-   "pb": "3.58x",
-   "divYield": 1.82,
-   "fairValue": 502.84,
-   "fairRange": "235.20 - 706.01",
+   "pe": "19.2x",
+   "pb": "3.65x",
+   "divYield": 1.78,
+   "fairValue": 485.74,
+   "fairRange": "232.26 - 683.60",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 625.72,
-    "rim": 235.2,
-    "oj": 706.01,
-    "subIndPe": 399.43,
-    "blWarranted": 484.91,
-    "evEbitda": 426.47
+    "fcffDcf": 605.25,
+    "rim": 232.26,
+    "oj": 683.6,
+    "subIndPe": 400.35,
+    "blWarranted": 448.33,
+    "evEbitda": 426.4
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 9.74,
-   "wacc": 9.02,
+   "wacc": 9.0,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2492": {
    "code": "2492",
@@ -2213,12 +2213,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 212.5,
-    "baseDate": "2026-12-15",
-    "w1": -8.01,
-    "m1": -25.7,
-    "q1": -29.17,
-    "y1": 87.22
+    "basePrice": 229.0,
+    "baseDate": "2026-12-17",
+    "w1": -3.17,
+    "m1": -1.29,
+    "q1": -22.9,
+    "y1": 101.76
    },
    "analystTarget": 480.0,
    "analystHigh": 480.0,
@@ -2240,27 +2240,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.6x",
-   "pb": "1.56x",
-   "divYield": 1.18,
-   "fairValue": 243.5,
-   "fairRange": "182.27 - 298.15",
+   "pe": "19.1x",
+   "pb": "1.61x",
+   "divYield": 1.14,
+   "fairValue": 247.72,
+   "fairRange": "182.27 - 306.13",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 254.47,
     "rim": 182.27,
     "oj": 271.55,
-    "subIndPe": 184.51,
-    "blWarranted": 298.15,
-    "evEbitda": 213.53
+    "subIndPe": 192.54,
+    "blWarranted": 306.13,
+    "evEbitda": 224.32
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 9.74,
    "wacc": 8.67,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3017": {
    "code": "3017",
@@ -2270,12 +2270,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 2205.0,
-    "baseDate": "2026-12-15",
-    "w1": -15.68,
-    "m1": -27.47,
-    "q1": -29.21,
-    "y1": 63.94
+    "basePrice": 2520.0,
+    "baseDate": "2026-12-17",
+    "w1": -0.59,
+    "m1": 2.02,
+    "q1": -20.88,
+    "y1": 88.06
    },
    "analystTarget": 4067.37,
    "analystHigh": 5200.0,
@@ -2283,7 +2283,7 @@
    "analystCount": 19,
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 164.79,
+   "forwardEps": 166.417,
    "trailingEps": 89.52,
    "quality": {
     "score": 5,
@@ -2297,27 +2297,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "24.4x",
-   "pb": "12.93x",
-   "divYield": 0.95,
-   "fairValue": 3254.97,
-   "fairRange": "1,756.92 - 4,903.37",
+   "pe": "26.1x",
+   "pb": "13.84x",
+   "divYield": 0.88,
+   "fairValue": 3320.47,
+   "fairRange": "1,843.98 - 4,920.24",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 4903.37,
+    "fcffDcf": 4920.24,
     "rim": null,
-    "oj": 4764.54,
-    "subIndPe": 1756.92,
-    "blWarranted": 2137.0,
-    "evEbitda": 2461.96
+    "oj": 4796.15,
+    "subIndPe": 1843.98,
+    "blWarranted": 2235.03,
+    "evEbitda": 2579.24
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.92,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3324": {
    "code": "3324",
@@ -2327,12 +2327,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 765.0,
-    "baseDate": "2026-12-15",
-    "w1": -10.94,
-    "m1": -32.89,
-    "q1": -39.29,
-    "y1": -13.66
+    "basePrice": 857.0,
+    "baseDate": "2026-12-17",
+    "w1": -5.41,
+    "m1": -7.55,
+    "q1": -38.12,
+    "y1": -3.38
    },
    "analystTarget": 1468.31,
    "analystHigh": 2180.0,
@@ -2340,7 +2340,7 @@
    "analystCount": 16,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 84.068,
+   "forwardEps": 83.22,
    "trailingEps": 42.93,
    "quality": {
     "score": 4,
@@ -2356,24 +2356,24 @@
    "pe": "17.6x",
    "pb": "4.92x",
    "divYield": 1.52,
-   "fairValue": 1466.52,
-   "fairRange": "1,195.12 - 1,882.79",
+   "fairValue": 1489.68,
+   "fairRange": "1,210.78 - 1,882.79",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 1738.17,
     "rim": null,
     "oj": 1882.79,
-    "subIndPe": 1219.2,
-    "blWarranted": 1195.12,
-    "evEbitda": 1221.43
+    "subIndPe": 1293.56,
+    "blWarranted": 1210.78,
+    "evEbitda": 1261.92
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.7x",
    "costOfEquity": 9.62,
    "wacc": 9.13,
    "betaAdj": 1.28,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3653": {
    "code": "3653",
@@ -2383,12 +2383,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 4800.0,
-    "baseDate": "2026-12-15",
-    "w1": -1.64,
-    "m1": -10.2,
-    "q1": -9.6,
-    "y1": 69.01
+    "basePrice": 5370.0,
+    "baseDate": "2026-12-17",
+    "w1": 5.29,
+    "m1": 23.88,
+    "q1": 0.28,
+    "y1": 98.52
    },
    "analystTarget": 7962.31,
    "analystHigh": 10000.0,
@@ -2397,7 +2397,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 191.957,
-   "trailingEps": 54.72,
+   "trailingEps": 57.06,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2410,27 +2410,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "87.9x",
-   "pb": "26.22x",
-   "divYield": 0.45,
-   "fairValue": 3010.32,
-   "fairRange": "1,695.86 - 5,469.98",
+   "pe": "91.7x",
+   "pb": "27.33x",
+   "divYield": 0.43,
+   "fairValue": 3135.42,
+   "fairRange": "1,760.45 - 5,525.51",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 2991.47,
+    "fcffDcf": 2990.85,
     "rim": null,
-    "oj": 5469.98,
-    "subIndPe": 2207.03,
-    "blWarranted": 2529.75,
-    "evEbitda": 1695.86
+    "oj": 5525.51,
+    "subIndPe": 2307.82,
+    "blWarranted": 2674.6,
+    "evEbitda": 1760.45
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 8.6,
    "wacc": 8.6,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2421": {
    "code": "2421",
@@ -2440,12 +2440,12 @@
    "sector": "Industrials",
    "industry": "Specialty Industrial Machinery",
    "perf": {
-    "basePrice": 114.0,
-    "baseDate": "2026-12-15",
-    "w1": -6.17,
-    "m1": -14.93,
-    "q1": -27.85,
-    "y1": -25.25
+    "basePrice": 120.5,
+    "baseDate": "2026-12-17",
+    "w1": -2.82,
+    "m1": -5.12,
+    "q1": -25.62,
+    "y1": -21.24
    },
    "analystTarget": 213.33,
    "analystHigh": 265.0,
@@ -2454,7 +2454,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 13.761,
-   "trailingEps": 10.19,
+   "trailingEps": 10.46,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2467,27 +2467,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "11.4x",
-   "pb": "2.85x",
-   "divYield": 4.6,
-   "fairValue": 215.94,
-   "fairRange": "100.41 - 284.56",
+   "pe": "11.7x",
+   "pb": "2.93x",
+   "divYield": 4.48,
+   "fairValue": 216.79,
+   "fairRange": "100.41 - 277.67",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 284.56,
+    "fcffDcf": 277.67,
     "rim": 100.41,
     "oj": 261.96,
-    "subIndPe": 243.59,
-    "blWarranted": 156.78,
-    "evEbitda": 222.7
+    "subIndPe": 248.12,
+    "blWarranted": 160.91,
+    "evEbitda": 225.46
    },
    "peerGroup": "Industrials",
-   "peerPe": "12.8x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
-   "wacc": 8.46,
+   "wacc": 8.45,
    "betaAdj": 1.02,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2059": {
    "code": "2059",
@@ -2497,12 +2497,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Furnishings, Fixtures & Appliances",
    "perf": {
-    "basePrice": 5540.0,
-    "baseDate": "2026-12-15",
-    "w1": -15.36,
-    "m1": -29.7,
-    "q1": -52.71,
-    "y1": 54.32
+    "basePrice": 5970.0,
+    "baseDate": "2026-12-17",
+    "w1": -8.51,
+    "m1": -9.06,
+    "q1": -51.44,
+    "y1": 68.41
    },
    "analystTarget": 13194.86,
    "analystHigh": 18360.0,
@@ -2511,7 +2511,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 478.156,
-   "trailingEps": 261.06,
+   "trailingEps": 266.24,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2524,27 +2524,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "20.5x",
-   "pb": "11.61x",
-   "divYield": 0.92,
-   "fairValue": 9800.82,
-   "fairRange": "7,560.09 - 11,770.55",
+   "pe": "20.9x",
+   "pb": "11.84x",
+   "divYield": 0.9,
+   "fairValue": 9967.62,
+   "fairRange": "7,540.20 - 11,770.55",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 10455.59,
+    "fcffDcf": 10259.44,
     "rim": null,
     "oj": 11770.55,
-    "subIndPe": 9983.25,
-    "blWarranted": 8387.96,
-    "evEbitda": 7560.09
+    "subIndPe": 10611.15,
+    "blWarranted": 8698.73,
+    "evEbitda": 7540.2
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.3x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
-   "wacc": 8.59,
+   "wacc": 8.58,
    "betaAdj": 1.04,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3533": {
    "code": "3533",
@@ -2554,12 +2554,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 1430.0,
-    "baseDate": "2026-12-15",
-    "w1": -6.54,
-    "m1": -25.13,
-    "q1": -5.92,
-    "y1": 11.72
+    "basePrice": 1725.0,
+    "baseDate": "2026-12-17",
+    "w1": 10.93,
+    "m1": 2.68,
+    "q1": 10.93,
+    "y1": 31.18
    },
    "analystTarget": 2286.56,
    "analystHigh": 2720.0,
@@ -2568,7 +2568,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 109.494,
-   "trailingEps": 78.53,
+   "trailingEps": 86.22,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2581,27 +2581,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.2x",
-   "pb": "3.71x",
-   "divYield": 2.44,
-   "fairValue": 1671.72,
+   "pe": "20.0x",
+   "pb": "4.07x",
+   "divYield": 2.22,
+   "fairValue": 1646.72,
    "fairRange": "843.19 - 2,536.46",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 2320.29,
+    "fcffDcf": 2107.51,
     "rim": 843.19,
     "oj": 2536.46,
-    "subIndPe": 1062.27,
-    "blWarranted": 1416.0,
-    "evEbitda": 1485.86
+    "subIndPe": 1108.53,
+    "blWarranted": 1476.85,
+    "evEbitda": 1418.69
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3037": {
    "code": "3037",
@@ -2611,12 +2611,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 564.0,
-    "baseDate": "2026-12-15",
-    "w1": -16.69,
-    "m1": -28.15,
-    "q1": -40.69,
-    "y1": 163.55
+    "basePrice": 646.0,
+    "baseDate": "2026-12-17",
+    "w1": -3.73,
+    "m1": 1.41,
+    "q1": -31.28,
+    "y1": 204.72
    },
    "analystTarget": 1334.17,
    "analystHigh": 1800.0,
@@ -2625,7 +2625,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 43.572,
-   "trailingEps": 19.99,
+   "trailingEps": 21.16,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2638,27 +2638,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "29.2x",
-   "pb": "5.21x",
-   "divYield": 0.35,
-   "fairValue": 609.68,
+   "pe": "30.9x",
+   "pb": "5.52x",
+   "divYield": 0.33,
+   "fairValue": 608.21,
    "fairRange": "340.21 - 939.35",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 570.01,
+    "fcffDcf": 543.05,
     "rim": 340.21,
     "oj": 939.35,
-    "subIndPe": 506.08,
-    "blWarranted": 616.85,
-    "evEbitda": 582.95
+    "subIndPe": 523.85,
+    "blWarranted": 622.92,
+    "evEbitda": 573.67
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 9.74,
-   "wacc": 9.2,
+   "wacc": 9.17,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "8046": {
    "code": "8046",
@@ -2668,12 +2668,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 483.5,
-    "baseDate": "2026-12-15",
-    "w1": -27.07,
-    "m1": -50.51,
-    "q1": -55.44,
-    "y1": 94.18
+    "basePrice": 531.0,
+    "baseDate": "2026-12-17",
+    "w1": -13.52,
+    "m1": -32.95,
+    "q1": -50.14,
+    "y1": 118.07
    },
    "analystTarget": 1733.93,
    "analystHigh": 2700.0,
@@ -2682,7 +2682,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 53.576,
-   "trailingEps": 12.49,
+   "trailingEps": 12.99,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2695,27 +2695,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "38.7x",
-   "pb": "5.91x",
-   "divYield": 0.41,
-   "fairValue": 769.63,
-   "fairRange": "541.60 - 1,171.35",
+   "pe": "40.3x",
+   "pb": "6.15x",
+   "divYield": 0.4,
+   "fairValue": 777.82,
+   "fairRange": "541.44 - 1,171.35",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 541.6,
+    "fcffDcf": 541.44,
     "rim": null,
     "oj": 1171.35,
-    "subIndPe": 699.49,
-    "blWarranted": 765.22,
-    "evEbitda": 606.9
+    "subIndPe": 719.5,
+    "blWarranted": 772.35,
+    "evEbitda": 630.98
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 9.74,
    "wacc": 9.69,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3189": {
    "code": "3189",
@@ -2725,12 +2725,12 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "perf": {
-    "basePrice": 389.0,
-    "baseDate": "2026-12-15",
-    "w1": -22.2,
-    "m1": -41.77,
-    "q1": -51.07,
-    "y1": 180.87
+    "basePrice": 446.5,
+    "baseDate": "2026-12-17",
+    "w1": -6.0,
+    "m1": -17.62,
+    "q1": -44.53,
+    "y1": 228.31
    },
    "analystTarget": 1105.62,
    "analystHigh": 1580.0,
@@ -2739,7 +2739,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 33.655,
-   "trailingEps": 9.71,
+   "trailingEps": 9.04,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2752,27 +2752,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "41.9x",
-   "pb": "4.37x",
-   "divYield": 0.39,
-   "fairValue": 543.54,
-   "fairRange": "260.92 - 750.59",
+   "pe": "43.8x",
+   "pb": "4.56x",
+   "divYield": 0.37,
+   "fairValue": 550.99,
+   "fairRange": "260.92 - 779.38",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 488.07,
+    "fcffDcf": 488.35,
     "rim": 260.92,
     "oj": 720.9,
-    "subIndPe": 600.05,
-    "blWarranted": 486.67,
-    "evEbitda": 750.59
+    "subIndPe": 622.31,
+    "blWarranted": 491.19,
+    "evEbitda": 779.38
    },
    "peerGroup": "Technology",
-   "peerPe": "13.0x",
+   "peerPe": "13.5x",
    "costOfEquity": 9.74,
    "wacc": 9.22,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2368": {
    "code": "2368",
@@ -2782,12 +2782,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 623.0,
-    "baseDate": "2026-12-15",
-    "w1": -20.84,
-    "m1": -39.51,
-    "q1": -35.91,
-    "y1": 4.88
+    "basePrice": 690.0,
+    "baseDate": "2026-12-17",
+    "w1": -4.03,
+    "m1": -17.37,
+    "q1": -27.37,
+    "y1": 17.75
    },
    "analystTarget": 1456.67,
    "analystHigh": 2000.0,
@@ -2796,7 +2796,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 72.721,
-   "trailingEps": 33.78,
+   "trailingEps": 35.41,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2809,27 +2809,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.7x",
-   "pb": "6.15x",
-   "divYield": 1.57,
-   "fairValue": 1396.37,
-   "fairRange": "888.19 - 2,057.04",
+   "pe": "19.6x",
+   "pb": "6.45x",
+   "divYield": 1.5,
+   "fairValue": 1405.09,
+   "fairRange": "913.60 - 2,057.04",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 1951.95,
+    "fcffDcf": 1865.31,
     "rim": null,
     "oj": 2057.04,
-    "subIndPe": 888.19,
-    "blWarranted": 995.15,
-    "evEbitda": 999.34
+    "subIndPe": 913.6,
+    "blWarranted": 1038.86,
+    "evEbitda": 992.21
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 8.6,
-   "wacc": 8.46,
+   "wacc": 8.45,
    "betaAdj": 1.0,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3044": {
    "code": "3044",
@@ -2839,12 +2839,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 474.5,
-    "baseDate": "2026-12-15",
-    "w1": -2.27,
-    "m1": -10.98,
-    "q1": -3.26,
-    "y1": 58.7
+    "basePrice": 528.0,
+    "baseDate": "2026-12-17",
+    "w1": 1.93,
+    "m1": 20.55,
+    "q1": 5.18,
+    "y1": 73.4
    },
    "analystTarget": 696.25,
    "analystHigh": 760.0,
@@ -2866,27 +2866,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "16.0x",
-   "pb": "4.00x",
-   "divYield": 2.68,
-   "fairValue": 714.43,
+   "pe": "16.7x",
+   "pb": "4.18x",
+   "divYield": 2.57,
+   "fairValue": 725.42,
    "fairRange": "353.86 - 1,104.14",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 1104.14,
     "rim": 353.86,
     "oj": 955.97,
-    "subIndPe": 448.98,
-    "blWarranted": 605.42,
-    "evEbitda": 661.81
+    "subIndPe": 465.58,
+    "blWarranted": 629.28,
+    "evEbitda": 690.28
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 8.6,
    "wacc": 8.45,
    "betaAdj": 1.08,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6274": {
    "code": "6274",
@@ -2896,12 +2896,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 553.0,
-    "baseDate": "2026-12-15",
-    "w1": -20.2,
-    "m1": -43.22,
-    "q1": -59.64,
-    "y1": 36.54
+    "basePrice": 610.0,
+    "baseDate": "2026-12-17",
+    "w1": -7.99,
+    "m1": -22.78,
+    "q1": -53.79,
+    "y1": 47.34
    },
    "analystTarget": 2208.75,
    "analystHigh": 3515.0,
@@ -2910,7 +2910,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 89.878,
-   "trailingEps": 19.42,
+   "trailingEps": 20.02,
    "quality": {
     "score": 3,
     "max": 5,
@@ -2924,24 +2924,24 @@
    "pe": "20.0x",
    "pb": "6.07x",
    "divYield": 1.32,
-   "fairValue": 1471.68,
-   "fairRange": "982.30 - 2,117.59",
+   "fairValue": 1503.4,
+   "fairRange": "1,022.28 - 2,117.59",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 1560.16,
     "rim": null,
     "oj": 2117.59,
-    "subIndPe": 1173.43,
-    "blWarranted": 1300.31,
-    "evEbitda": 982.3
+    "subIndPe": 1207.0,
+    "blWarranted": 1378.14,
+    "evEbitda": 1022.28
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 9.74,
    "wacc": 9.53,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2383": {
    "code": "2383",
@@ -2951,12 +2951,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 3550.0,
-    "baseDate": "2026-12-15",
-    "w1": -10.8,
-    "m1": -15.78,
-    "q1": -30.6,
-    "y1": 137.46
+    "basePrice": 4000.0,
+    "baseDate": "2026-12-17",
+    "w1": 0.76,
+    "m1": 12.99,
+    "q1": -14.8,
+    "y1": 167.56
    },
    "analystTarget": 8214.47,
    "analystHigh": 11700.0,
@@ -2965,7 +2965,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 281.205,
-   "trailingEps": 93.29,
+   "trailingEps": 99.2,
    "quality": {
     "score": 5,
     "max": 5,
@@ -2978,27 +2978,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "38.0x",
-   "pb": "17.31x",
-   "divYield": 0.7,
-   "fairValue": 4436.99,
-   "fairRange": "2,938.97 - 6,722.97",
+   "pe": "40.4x",
+   "pb": "18.41x",
+   "divYield": 0.66,
+   "fairValue": 4484.61,
+   "fairRange": "3,056.76 - 6,722.97",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 4587.96,
+    "fcffDcf": 4585.84,
     "rim": null,
     "oj": 6722.97,
-    "subIndPe": 3266.1,
-    "blWarranted": 3974.2,
-    "evEbitda": 2938.97
+    "subIndPe": 3380.83,
+    "blWarranted": 4025.28,
+    "evEbitda": 3056.76
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 9.74,
    "wacc": 9.5,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "8069": {
    "code": "8069",
@@ -3008,12 +3008,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 132.0,
-    "baseDate": "2026-12-15",
-    "w1": 3.94,
-    "m1": -9.59,
-    "q1": -9.59,
-    "y1": -27.27
+    "basePrice": 133.0,
+    "baseDate": "2026-12-17",
+    "w1": -3.27,
+    "m1": -4.32,
+    "q1": -8.59,
+    "y1": -27.72
    },
    "analystTarget": 185.58,
    "analystHigh": 240.0,
@@ -3022,7 +3022,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 12.413,
-   "trailingEps": 8.88,
+   "trailingEps": 8.75,
    "quality": {
     "score": 4,
     "max": 5,
@@ -3037,24 +3037,24 @@
    "pe": "14.6x",
    "pb": "1.82x",
    "divYield": 4.53,
-   "fairValue": 144.24,
-   "fairRange": "104.22 - 184.11",
+   "fairValue": 147.57,
+   "fairRange": "107.63 - 184.11",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 142.0,
+    "fcffDcf": 144.23,
     "rim": 110.27,
     "oj": 184.11,
-    "subIndPe": 104.41,
-    "blWarranted": 176.42,
-    "evEbitda": 104.22
+    "subIndPe": 107.63,
+    "blWarranted": 184.01,
+    "evEbitda": 110.16
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.85,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6176": {
    "code": "6176",
@@ -3064,12 +3064,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 71.7,
-    "baseDate": "2026-12-15",
-    "w1": -0.69,
-    "m1": -11.26,
-    "q1": -22.07,
-    "y1": -52.62
+    "basePrice": 73.7,
+    "baseDate": "2026-12-17",
+    "w1": -1.99,
+    "m1": -6.71,
+    "q1": -21.09,
+    "y1": -51.93
    },
    "analystTarget": 135.66,
    "analystHigh": 220.0,
@@ -3078,7 +3078,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 7.96,
-   "trailingEps": 7.51,
+   "trailingEps": 7.72,
    "quality": {
     "score": 3,
     "max": 5,
@@ -3089,27 +3089,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "8.1x",
-   "pb": "0.69x",
-   "divYield": 4.88,
-   "fairValue": 132.77,
-   "fairRange": "66.95 - 207.90",
+   "pe": "8.3x",
+   "pb": "0.70x",
+   "divYield": 4.76,
+   "fairValue": 133.4,
+   "fairRange": "69.02 - 203.27",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 207.9,
+    "fcffDcf": 203.27,
     "rim": 116.15,
     "oj": 102.84,
-    "subIndPe": 66.95,
-    "blWarranted": 132.79,
-    "evEbitda": 185.3
+    "subIndPe": 69.02,
+    "blWarranted": 137.13,
+    "evEbitda": 187.08
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2478": {
    "code": "2478",
@@ -3119,15 +3119,15 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 75.1,
-    "baseDate": "2026-12-15",
-    "w1": -12.27,
-    "m1": -27.44,
-    "q1": -35.81,
-    "y1": 37.29
+    "basePrice": 80.4,
+    "baseDate": "2026-12-17",
+    "w1": -8.11,
+    "m1": -9.46,
+    "q1": -31.86,
+    "y1": 43.32
    },
    "forwardEps": 7.25,
-   "trailingEps": 6.13,
+   "trailingEps": 6.33,
    "quality": {
     "score": 5,
     "max": 5,
@@ -3140,27 +3140,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "12.2x",
-   "pb": "1.40x",
-   "divYield": 2.66,
-   "fairValue": 83.97,
-   "fairRange": "60.98 - 99.50",
+   "pe": "12.6x",
+   "pb": "1.45x",
+   "divYield": 2.58,
+   "fairValue": 84.41,
+   "fairRange": "62.87 - 101.75",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 89.95,
+    "fcffDcf": 87.44,
     "rim": 74.47,
     "oj": 79.63,
-    "subIndPe": 60.98,
-    "blWarranted": 99.5,
-    "evEbitda": 98.18
+    "subIndPe": 62.87,
+    "blWarranted": 101.75,
+    "evEbitda": 99.0
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 9.38,
-   "wacc": 8.89,
+   "wacc": 8.87,
    "betaAdj": 1.24,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2881": {
    "code": "2881",
@@ -3170,21 +3170,21 @@
    "sector": "Financial Services",
    "industry": "Insurance - Life",
    "perf": {
-    "basePrice": 117.5,
-    "baseDate": "2026-12-15",
-    "w1": -6.37,
-    "m1": -27.24,
-    "q1": -22.19,
-    "y1": 22.4
+    "basePrice": 129.0,
+    "baseDate": "2026-12-17",
+    "w1": 4.88,
+    "m1": -14.29,
+    "q1": -14.85,
+    "y1": 32.58
    },
-   "analystTarget": 141.21,
-   "analystHigh": 173.0,
+   "analystTarget": 137.63,
+   "analystHigh": 169.0,
    "analystLow": 85.85,
    "analystCount": 12,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 9.952,
-   "trailingEps": 7.85,
+   "forwardEps": 9.917,
+   "trailingEps": 8.01,
    "quality": {
     "score": 5,
     "max": 5,
@@ -3197,27 +3197,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "11.7x",
-   "pb": "1.37x",
-   "divYield": 3.62,
-   "fairValue": 123.84,
-   "fairRange": "110.69 - 134.42",
+   "pe": "12.2x",
+   "pb": "1.43x",
+   "divYield": 3.47,
+   "fairValue": 123.42,
+   "fairRange": "110.69 - 134.08",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 110.69,
     "oj": 123.04,
-    "subIndPe": 125.63,
-    "blWarranted": 134.42,
+    "subIndPe": 124.13,
+    "blWarranted": 134.08,
     "evEbitda": null
    },
    "peerGroup": "Financial Services",
-   "peerPe": "13.3x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.84,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2882": {
    "code": "2882",
@@ -3227,21 +3227,21 @@
    "sector": "Financial Services",
    "industry": "Insurance - Life",
    "perf": {
-    "basePrice": 90.6,
-    "baseDate": "2026-12-15",
-    "w1": -4.93,
-    "m1": -20.87,
-    "q1": -17.64,
-    "y1": 29.06
+    "basePrice": 92.6,
+    "baseDate": "2026-12-17",
+    "w1": -3.14,
+    "m1": -16.58,
+    "q1": -17.32,
+    "y1": 26.5
    },
-   "analystTarget": 120.63,
+   "analystTarget": 117.99,
    "analystHigh": 130.0,
    "analystLow": 97.0,
    "analystCount": 11,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 8.876,
-   "trailingEps": 6.57,
+   "forwardEps": 8.549,
+   "trailingEps": 6.76,
    "quality": {
     "score": 3,
     "max": 5,
@@ -3252,27 +3252,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "10.6x",
+   "pe": "10.7x",
    "pb": "1.29x",
-   "divYield": 3.86,
-   "fairValue": 99.55,
-   "fairRange": "91.43 - 104.24",
+   "divYield": 3.85,
+   "fairValue": 99.59,
+   "fairRange": "92.12 - 104.46",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
-    "rim": 91.43,
-    "oj": 104.24,
-    "subIndPe": 100.02,
-    "blWarranted": 104.22,
+    "rim": 92.12,
+    "oj": 104.22,
+    "subIndPe": 98.82,
+    "blWarranted": 104.46,
     "evEbitda": null
    },
    "peerGroup": "Financial Services",
-   "peerPe": "13.3x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.85,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2891": {
    "code": "2891",
@@ -3282,12 +3282,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 55.3,
-    "baseDate": "2026-12-15",
-    "w1": -10.37,
-    "m1": -29.73,
-    "q1": -20.66,
-    "y1": 18.54
+    "basePrice": 52.5,
+    "baseDate": "2026-12-17",
+    "w1": -12.94,
+    "m1": -32.26,
+    "q1": -26.26,
+    "y1": 7.25
    },
    "analystTarget": 76.36,
    "analystHigh": 87.0,
@@ -3295,7 +3295,7 @@
    "analystCount": 13,
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 4.47,
+   "forwardEps": 4.437,
    "trailingEps": 4.06,
    "quality": {
     "score": 5,
@@ -3309,27 +3309,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "13.4x",
-   "pb": "1.53x",
-   "divYield": 4.52,
-   "fairValue": 58.66,
-   "fairRange": "43.27 - 71.20",
+   "pe": "13.2x",
+   "pb": "1.51x",
+   "divYield": 4.58,
+   "fairValue": 58.73,
+   "fairRange": "43.27 - 70.27",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 43.27,
     "oj": 57.43,
-    "subIndPe": 71.2,
-    "blWarranted": 65.2,
+    "subIndPe": 70.27,
+    "blWarranted": 65.95,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
-   "peerPe": "14.4x",
+   "peerPe": "14.2x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.81,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2886": {
    "code": "2886",
@@ -3339,12 +3339,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 47.0,
-    "baseDate": "2026-12-15",
-    "w1": 3.3,
-    "m1": -15.16,
-    "q1": -9.27,
-    "y1": 16.48
+    "basePrice": 46.25,
+    "baseDate": "2026-12-17",
+    "w1": -0.43,
+    "m1": -15.45,
+    "q1": -10.89,
+    "y1": 14.62
    },
    "analystTarget": 49.82,
    "analystHigh": 62.0,
@@ -3353,7 +3353,7 @@
    "consensusLabel": "持有",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 2.902,
-   "trailingEps": 2.36,
+   "trailingEps": 2.35,
    "quality": {
     "score": 4,
     "max": 5,
@@ -3367,16 +3367,16 @@
    },
    "pe": "17.6x",
    "pb": "1.71x",
-   "divYield": 3.72,
-   "fairValue": 34.62,
-   "fairRange": "31.01 - 37.88",
+   "divYield": 3.73,
+   "fairValue": 34.57,
+   "fairRange": "31.01 - 37.70",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 31.01,
     "oj": 36.32,
-    "subIndPe": 37.88,
-    "blWarranted": 35.13,
+    "subIndPe": 37.7,
+    "blWarranted": 35.09,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
@@ -3385,7 +3385,7 @@
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2884": {
    "code": "2884",
@@ -3395,12 +3395,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 37.6,
-    "baseDate": "2026-12-15",
-    "w1": -2.34,
-    "m1": -22.15,
-    "q1": -17.63,
-    "y1": 14.11
+    "basePrice": 37.3,
+    "baseDate": "2026-12-17",
+    "w1": -6.05,
+    "m1": -20.04,
+    "q1": -21.14,
+    "y1": 11.34
    },
    "analystTarget": 43.39,
    "analystHigh": 52.0,
@@ -3421,27 +3421,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "16.4x",
-   "pb": "1.91x",
-   "divYield": 3.72,
-   "fairValue": 35.34,
-   "fairRange": "25.34 - 53.63",
+   "pe": "16.3x",
+   "pb": "1.90x",
+   "divYield": 3.74,
+   "fairValue": 35.21,
+   "fairRange": "25.34 - 52.93",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 25.34,
     "oj": 37.34,
-    "subIndPe": 53.63,
-    "blWarranted": 32.61,
+    "subIndPe": 52.93,
+    "blWarranted": 32.63,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
-   "peerPe": "14.4x",
+   "peerPe": "14.2x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2892": {
    "code": "2892",
@@ -3451,12 +3451,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 34.25,
-    "baseDate": "2026-12-15",
-    "w1": -5.26,
-    "m1": -21.17,
-    "q1": -13.4,
-    "y1": 18.51
+    "basePrice": 34.05,
+    "baseDate": "2026-12-17",
+    "w1": -6.07,
+    "m1": -19.12,
+    "q1": -16.44,
+    "y1": 16.41
    },
    "analystTarget": 39.14,
    "analystHigh": 42.0,
@@ -3465,7 +3465,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 2.399,
-   "trailingEps": 1.87,
+   "trailingEps": 1.88,
    "quality": {
     "score": 3,
     "max": 5,
@@ -3476,18 +3476,18 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "15.6x",
-   "pb": "1.59x",
-   "divYield": 3.8,
-   "fairValue": 28.52,
-   "fairRange": "24.87 - 32.66",
+   "pe": "15.8x",
+   "pb": "1.60x",
+   "divYield": 3.77,
+   "fairValue": 28.48,
+   "fairRange": "24.87 - 32.50",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 24.87,
     "oj": 29.61,
-    "subIndPe": 32.66,
-    "blWarranted": 28.82,
+    "subIndPe": 32.5,
+    "blWarranted": 28.79,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
@@ -3496,7 +3496,7 @@
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2880": {
    "code": "2880",
@@ -3506,12 +3506,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 40.35,
-    "baseDate": "2026-12-15",
-    "w1": -4.38,
-    "m1": -22.25,
-    "q1": -13.97,
-    "y1": 30.0
+    "basePrice": 38.35,
+    "baseDate": "2026-12-17",
+    "w1": -7.48,
+    "m1": -24.51,
+    "q1": -19.94,
+    "y1": 21.8
    },
    "analystTarget": 41.45,
    "analystHigh": 49.0,
@@ -3532,18 +3532,18 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "17.2x",
-   "pb": "2.25x",
-   "divYield": 3.59,
-   "fairValue": 28.56,
-   "fairRange": "22.95 - 35.15",
+   "pe": "16.7x",
+   "pb": "2.18x",
+   "divYield": 3.72,
+   "fairValue": 28.52,
+   "fairRange": "22.95 - 34.98",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 22.95,
     "oj": 32.16,
-    "subIndPe": 35.15,
-    "blWarranted": 28.05,
+    "subIndPe": 34.98,
+    "blWarranted": 28.04,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
@@ -3552,7 +3552,7 @@
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2885": {
    "code": "2885",
@@ -3562,12 +3562,12 @@
    "sector": "Financial Services",
    "industry": "Financial Conglomerates",
    "perf": {
-    "basePrice": 55.0,
-    "baseDate": "2026-12-15",
-    "w1": -11.0,
-    "m1": -24.35,
-    "q1": -19.47,
-    "y1": 47.42
+    "basePrice": 56.1,
+    "baseDate": "2026-12-17",
+    "w1": -9.81,
+    "m1": -17.5,
+    "q1": -18.7,
+    "y1": 48.27
    },
    "analystTarget": 69.36,
    "analystHigh": 82.0,
@@ -3575,7 +3575,7 @@
    "analystCount": 5,
    "consensusLabel": "持有",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 4.903,
+   "forwardEps": 5.027,
    "trailingEps": 2.63,
    "quality": {
     "score": 5,
@@ -3592,24 +3592,24 @@
    "pe": "11.8x",
    "pb": "1.87x",
    "divYield": 4.0,
-   "fairValue": 57.21,
-   "fairRange": "42.96 - 67.78",
+   "fairValue": 57.24,
+   "fairRange": "42.96 - 68.25",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 42.96,
     "oj": 61.58,
-    "subIndPe": 56.83,
-    "blWarranted": 67.78,
+    "subIndPe": 56.15,
+    "blWarranted": 68.25,
     "evEbitda": null
    },
    "peerGroup": "Financial Services",
-   "peerPe": "13.3x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.86,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2887": {
    "code": "2887",
@@ -3620,11 +3620,11 @@
    "industry": "Banks - Regional",
    "perf": {
     "basePrice": 29.25,
-    "baseDate": "2026-12-15",
-    "w1": -8.59,
-    "m1": -28.13,
-    "q1": -32.6,
-    "y1": 47.34
+    "baseDate": "2026-12-17",
+    "w1": -8.88,
+    "m1": -25.57,
+    "q1": -33.6,
+    "y1": 39.02
    },
    "analystTarget": 35.0,
    "analystHigh": 42.0,
@@ -3632,7 +3632,7 @@
    "analystCount": 5,
    "consensusLabel": "持有",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 3.223,
+   "forwardEps": 3.209,
    "trailingEps": 1.89,
    "quality": {
     "score": 2,
@@ -3643,27 +3643,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "9.8x",
+   "pe": "9.9x",
    "pb": "1.08x",
-   "divYield": 3.76,
-   "fairValue": 38.91,
-   "fairRange": "33.03 - 47.71",
+   "divYield": 3.75,
+   "fairValue": 38.77,
+   "fairRange": "33.03 - 47.09",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 33.03,
     "oj": 39.46,
-    "subIndPe": 47.71,
-    "blWarranted": 38.68,
+    "subIndPe": 47.09,
+    "blWarranted": 38.63,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
-   "peerPe": "14.4x",
+   "peerPe": "14.2x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.8,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2890": {
    "code": "2890",
@@ -3673,12 +3673,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 35.65,
-    "baseDate": "2026-12-15",
-    "w1": -4.55,
-    "m1": -18.7,
-    "q1": -19.98,
-    "y1": 29.64
+    "basePrice": 35.7,
+    "baseDate": "2026-12-17",
+    "w1": -2.19,
+    "m1": -14.49,
+    "q1": -22.31,
+    "y1": 26.0
    },
    "analystTarget": 41.6,
    "analystHigh": 42.0,
@@ -3700,27 +3700,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "12.3x",
-   "pb": "1.88x",
-   "divYield": 3.65,
-   "fairValue": 30.62,
-   "fairRange": "25.18 - 35.24",
+   "pe": "11.9x",
+   "pb": "1.83x",
+   "divYield": 3.75,
+   "fairValue": 30.49,
+   "fairRange": "25.18 - 34.78",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 25.18,
     "oj": 34.59,
-    "subIndPe": 35.24,
-    "blWarranted": 30.94,
+    "subIndPe": 34.78,
+    "blWarranted": 30.82,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
-   "peerPe": "14.4x",
+   "peerPe": "14.2x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "5880": {
    "code": "5880",
@@ -3730,15 +3730,15 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 24.9,
-    "baseDate": "2026-12-15",
-    "w1": -4.23,
-    "m1": -12.78,
-    "q1": -7.78,
-    "y1": 3.75
+    "basePrice": 24.45,
+    "baseDate": "2026-12-17",
+    "w1": -6.68,
+    "m1": -12.99,
+    "q1": -11.25,
+    "y1": 1.26
    },
    "forwardEps": 1.86,
-   "trailingEps": 1.33,
+   "trailingEps": 1.3,
    "quality": {
     "score": 2,
     "max": 5,
@@ -3748,27 +3748,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "16.2x",
+   "pe": "16.1x",
    "pb": "1.36x",
-   "divYield": 4.22,
-   "fairValue": 21.76,
-   "fairRange": "20.55 - 22.45",
+   "divYield": 4.23,
+   "fairValue": 21.69,
+   "fairRange": "20.55 - 22.40",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 20.55,
     "oj": 22.21,
-    "subIndPe": 22.05,
-    "blWarranted": 22.45,
+    "subIndPe": 21.76,
+    "blWarranted": 22.4,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
-   "peerPe": "14.4x",
+   "peerPe": "14.2x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2883": {
    "code": "2883",
@@ -3778,21 +3778,21 @@
    "sector": "Financial Services",
    "industry": "Insurance - Life",
    "perf": {
-    "basePrice": 26.95,
-    "baseDate": "2026-12-15",
-    "w1": -7.86,
-    "m1": -25.76,
-    "q1": -29.36,
-    "y1": 57.6
+    "basePrice": 26.55,
+    "baseDate": "2026-12-17",
+    "w1": -8.13,
+    "m1": -22.25,
+    "q1": -33.04,
+    "y1": 52.15
    },
-   "analystTarget": 41.2,
+   "analystTarget": 37.53,
    "analystHigh": 42.6,
-   "analystLow": 40.0,
+   "analystLow": 30.0,
    "analystCount": 3,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 2.637,
-   "trailingEps": 1.74,
+   "forwardEps": 2.828,
+   "trailingEps": 1.75,
    "quality": {
     "score": 5,
     "max": 5,
@@ -3807,25 +3807,25 @@
    },
    "pe": "10.0x",
    "pb": "0.99x",
-   "divYield": 3.71,
-   "fairValue": 36.72,
-   "fairRange": "31.89 - 40.79",
+   "divYield": 3.72,
+   "fairValue": 36.67,
+   "fairRange": "31.89 - 40.91",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 31.89,
     "oj": 33.51,
-    "subIndPe": 39.24,
-    "blWarranted": 40.79,
+    "subIndPe": 38.77,
+    "blWarranted": 40.91,
     "evEbitda": null
    },
    "peerGroup": "Financial Services",
-   "peerPe": "13.3x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.86,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2834": {
    "code": "2834",
@@ -3835,12 +3835,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 15.45,
-    "baseDate": "2026-12-15",
-    "w1": -4.33,
-    "m1": -12.46,
-    "q1": -14.17,
-    "y1": 4.3
+    "basePrice": 15.55,
+    "baseDate": "2026-12-17",
+    "w1": -4.31,
+    "m1": -9.59,
+    "q1": -17.07,
+    "y1": 3.67
    },
    "forwardEps": 0.85,
    "trailingEps": 1.21,
@@ -3853,18 +3853,18 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "11.5x",
-   "pb": "1.01x",
-   "divYield": 6.47,
-   "fairValue": 12.4,
-   "fairRange": "9.34 - 14.09",
+   "pe": "11.6x",
+   "pb": "1.02x",
+   "divYield": 6.41,
+   "fairValue": 12.38,
+   "fairRange": "9.29 - 14.09",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 14.09,
     "oj": 9.75,
-    "subIndPe": 9.34,
-    "blWarranted": 13.84,
+    "subIndPe": 9.29,
+    "blWarranted": 13.8,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
@@ -3873,7 +3873,7 @@
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "5876": {
    "code": "5876",
@@ -3883,12 +3883,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 49.1,
-    "baseDate": "2026-12-15",
-    "w1": -2.96,
-    "m1": -8.05,
-    "q1": -1.41,
-    "y1": 22.9
+    "basePrice": 49.05,
+    "baseDate": "2026-12-17",
+    "w1": -5.49,
+    "m1": -7.97,
+    "q1": -1.8,
+    "y1": 22.78
    },
    "analystTarget": 55.0,
    "analystHigh": 55.0,
@@ -3897,7 +3897,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 4.38,
-   "trailingEps": 3.02,
+   "trailingEps": 3.12,
    "quality": {
     "score": 3,
     "max": 5,
@@ -3908,27 +3908,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "13.6x",
-   "pb": "1.12x",
-   "divYield": 3.67,
-   "fairValue": 57.71,
-   "fairRange": "48.60 - 75.25",
+   "pe": "14.0x",
+   "pb": "1.15x",
+   "divYield": 3.56,
+   "fairValue": 57.54,
+   "fairRange": "48.60 - 74.27",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 48.6,
     "oj": 55.73,
-    "subIndPe": 75.25,
-    "blWarranted": 56.35,
+    "subIndPe": 74.27,
+    "blWarranted": 56.41,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
-   "peerPe": "14.4x",
+   "peerPe": "14.2x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2897": {
    "code": "2897",
@@ -3938,12 +3938,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 9.5,
-    "baseDate": "2026-12-15",
-    "w1": -6.4,
-    "m1": -9.09,
-    "q1": -15.18,
-    "y1": 4.05
+    "basePrice": 9.51,
+    "baseDate": "2026-12-17",
+    "w1": -6.31,
+    "m1": -7.67,
+    "q1": -15.47,
+    "y1": 3.93
    },
    "trailingEps": 0.64,
    "quality": {
@@ -3955,18 +3955,18 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "11.1x",
+   "pe": "11.0x",
    "pb": "0.65x",
-   "divYield": 5.47,
-   "fairValue": 10.83,
-   "fairRange": "7.03 - 13.09",
+   "divYield": 5.49,
+   "fairValue": 10.81,
+   "fairRange": "7.00 - 13.09",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 13.09,
     "oj": 7.9,
-    "subIndPe": 7.03,
-    "blWarranted": 12.33,
+    "subIndPe": 7.0,
+    "blWarranted": 12.28,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
@@ -3975,7 +3975,7 @@
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2801": {
    "code": "2801",
@@ -3985,12 +3985,12 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "perf": {
-    "basePrice": 23.85,
-    "baseDate": "2026-12-15",
-    "w1": -5.73,
-    "m1": -17.76,
-    "q1": -14.82,
-    "y1": 18.67
+    "basePrice": 23.8,
+    "baseDate": "2026-12-17",
+    "w1": -6.48,
+    "m1": -15.45,
+    "q1": -19.59,
+    "y1": 17.85
    },
    "trailingEps": 1.52,
    "quality": {
@@ -4004,16 +4004,16 @@
    },
    "pe": "13.7x",
    "pb": "1.24x",
-   "divYield": 4.4,
-   "fairValue": 19.11,
-   "fairRange": "16.70 - 20.55",
+   "divYield": 4.42,
+   "fairValue": 19.06,
+   "fairRange": "16.62 - 20.48",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 19.7,
     "oj": 17.75,
-    "subIndPe": 16.7,
-    "blWarranted": 20.55,
+    "subIndPe": 16.62,
+    "blWarranted": 20.48,
     "evEbitda": null
    },
    "peerGroup": "Banks - Regional",
@@ -4022,7 +4022,7 @@
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1301": {
    "code": "1301",
@@ -4032,12 +4032,12 @@
    "sector": "Basic Materials",
    "industry": "Specialty Chemicals",
    "perf": {
-    "basePrice": 54.1,
-    "baseDate": "2026-12-15",
-    "w1": -10.58,
-    "m1": -23.91,
-    "q1": -12.74,
-    "y1": 34.74
+    "basePrice": 56.4,
+    "baseDate": "2026-12-17",
+    "w1": -5.53,
+    "m1": -16.44,
+    "q1": -12.69,
+    "y1": 41.35
    },
    "analystTarget": 74.17,
    "analystHigh": 91.0,
@@ -4061,24 +4061,24 @@
    "pe": "20.5x",
    "pb": "0.51x",
    "divYield": 0.92,
-   "fairValue": 75.08,
-   "fairRange": "48.54 - 109.69",
+   "fairValue": 75.7,
+   "fairRange": "48.54 - 110.66",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 48.54,
     "rim": 88.38,
     "oj": 51.7,
-    "subIndPe": 109.69,
-    "blWarranted": 89.78,
-    "evEbitda": 52.14
+    "subIndPe": 110.66,
+    "blWarranted": 91.43,
+    "evEbitda": 52.76
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "17.1x",
+   "peerPe": "17.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1303": {
    "code": "1303",
@@ -4088,12 +4088,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 186.5,
-    "baseDate": "2026-12-15",
-    "w1": -20.13,
-    "m1": -38.65,
-    "q1": -15.8,
-    "y1": 220.45
+    "basePrice": 207.0,
+    "baseDate": "2026-12-17",
+    "w1": -16.19,
+    "m1": -20.84,
+    "q1": -12.29,
+    "y1": 260.63
    },
    "analystTarget": 385.33,
    "analystHigh": 506.0,
@@ -4101,7 +4101,7 @@
    "analystCount": 6,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 26.434,
+   "forwardEps": 26.55,
    "trailingEps": 10.67,
    "quality": {
     "score": 5,
@@ -4115,27 +4115,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "17.4x",
-   "pb": "2.77x",
-   "divYield": 0.43,
-   "fairValue": 321.05,
-   "fairRange": "160.27 - 710.95",
+   "pe": "18.3x",
+   "pb": "2.92x",
+   "divYield": 0.41,
+   "fairValue": 328.31,
+   "fairRange": "166.94 - 710.95",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 180.07,
     "rim": 220.04,
     "oj": 710.95,
-    "subIndPe": 341.53,
-    "blWarranted": 346.87,
-    "evEbitda": 160.27
+    "subIndPe": 351.3,
+    "blWarranted": 360.25,
+    "evEbitda": 166.94
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "12.0x",
+   "peerPe": "12.4x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.88,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1326": {
    "code": "1326",
@@ -4145,12 +4145,12 @@
    "sector": "Basic Materials",
    "industry": "Chemicals",
    "perf": {
-    "basePrice": 54.6,
-    "baseDate": "2026-12-15",
-    "w1": -11.65,
-    "m1": -27.2,
-    "q1": -17.02,
-    "y1": 68.26
+    "basePrice": 56.7,
+    "baseDate": "2026-12-17",
+    "w1": -9.42,
+    "m1": -19.57,
+    "q1": -17.35,
+    "y1": 76.91
    },
    "analystTarget": 77.17,
    "analystHigh": 90.0,
@@ -4159,7 +4159,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 3.282,
-   "trailingEps": 2.98,
+   "trailingEps": 3.07,
    "quality": {
     "score": 4,
     "max": 5,
@@ -4171,27 +4171,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "18.3x",
-   "pb": "0.53x",
-   "divYield": 1.1,
-   "fairValue": 52.59,
-   "fairRange": "33.05 - 84.35",
+   "pe": "18.9x",
+   "pb": "0.55x",
+   "divYield": 1.07,
+   "fairValue": 53.13,
+   "fairRange": "33.82 - 84.35",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 37.76,
+    "fcffDcf": 37.61,
     "rim": 84.35,
     "oj": 33.82,
-    "subIndPe": 33.05,
-    "blWarranted": 70.18,
-    "evEbitda": 75.47
+    "subIndPe": 34.39,
+    "blWarranted": 71.03,
+    "evEbitda": 77.02
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "14.4x",
+   "peerPe": "15.0x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.84,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6505": {
    "code": "6505",
@@ -4201,12 +4201,12 @@
    "sector": "Energy",
    "industry": "Oil & Gas Refining & Marketing",
    "perf": {
-    "basePrice": 70.9,
-    "baseDate": "2026-12-15",
-    "w1": -16.78,
-    "m1": -23.35,
-    "q1": -14.48,
-    "y1": 43.96
+    "basePrice": 71.8,
+    "baseDate": "2026-12-17",
+    "w1": -14.22,
+    "m1": -19.87,
+    "q1": -16.71,
+    "y1": 48.81
    },
    "analystTarget": 118.83,
    "analystHigh": 160.0,
@@ -4215,7 +4215,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 6.714,
-   "trailingEps": 7.61,
+   "trailingEps": 7.51,
    "quality": {
     "score": 4,
     "max": 5,
@@ -4227,27 +4227,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "9.3x",
-   "pb": "1.22x",
-   "divYield": 1.69,
-   "fairValue": 79.1,
-   "fairRange": "61.68 - 100.51",
+   "pe": "9.2x",
+   "pb": "1.21x",
+   "divYield": 1.71,
+   "fairValue": 79.95,
+   "fairRange": "62.35 - 101.47",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 100.51,
+    "fcffDcf": 101.47,
     "rim": 81.77,
     "oj": 65.19,
-    "subIndPe": 61.68,
-    "blWarranted": 78.12,
-    "evEbitda": 94.99
+    "subIndPe": 62.35,
+    "blWarranted": 79.14,
+    "evEbitda": 98.6
    },
    "peerGroup": "Market",
-   "peerPe": "13.1x",
+   "peerPe": "13.3x",
    "costOfEquity": 8.6,
    "wacc": 8.49,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2002": {
    "code": "2002",
@@ -4257,12 +4257,12 @@
    "sector": "Basic Materials",
    "industry": "Steel",
    "perf": {
-    "basePrice": 16.95,
-    "baseDate": "2026-12-15",
-    "w1": -3.14,
-    "m1": -7.88,
-    "q1": -9.12,
-    "y1": -8.63
+    "basePrice": 17.15,
+    "baseDate": "2026-12-17",
+    "w1": -3.11,
+    "m1": -4.46,
+    "q1": -8.29,
+    "y1": -6.79
    },
    "analystTarget": 20.6,
    "analystHigh": 23.0,
@@ -4286,24 +4286,24 @@
    "pe": "423.8x",
    "pb": "0.86x",
    "divYield": 0.88,
-   "fairValue": 14.24,
-   "fairRange": "7.82 - 100.64",
+   "fairValue": 14.47,
+   "fairRange": "7.82 - 108.37",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 14.99,
     "oj": 7.82,
-    "subIndPe": 10.03,
-    "blWarranted": 16.58,
-    "evEbitda": 100.64
+    "subIndPe": 10.44,
+    "blWarranted": 17.06,
+    "evEbitda": 108.37
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "14.4x",
+   "peerPe": "15.0x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1519": {
    "code": "1519",
@@ -4313,21 +4313,21 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
    "perf": {
-    "basePrice": 483.0,
-    "baseDate": "2026-12-15",
-    "w1": -5.11,
-    "m1": -4.36,
-    "q1": -30.4,
-    "y1": -33.42
+    "basePrice": 581.0,
+    "baseDate": "2026-12-17",
+    "w1": 17.49,
+    "m1": 24.28,
+    "q1": -17.59,
+    "y1": -16.46
    },
-   "analystTarget": 878.89,
-   "analystHigh": 1000.0,
-   "analystLow": 720.0,
+   "analystTarget": 796.27,
+   "analystHigh": 963.0,
+   "analystLow": 620.0,
    "analystCount": 8,
-   "consensusLabel": null,
+   "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 22.747,
-   "trailingEps": 15.28,
+   "forwardEps": 22.663,
+   "trailingEps": 16.8,
    "quality": {
     "score": 5,
     "max": 5,
@@ -4340,27 +4340,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "31.6x",
-   "pb": "15.87x",
-   "divYield": 2.48,
-   "fairValue": 400.54,
-   "fairRange": "294.70 - 550.00",
+   "pe": "34.7x",
+   "pb": "17.44x",
+   "divYield": 2.26,
+   "fairValue": 404.37,
+   "fairRange": "279.21 - 564.94",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 433.71,
+    "fcffDcf": 412.29,
     "rim": null,
-    "oj": 550.0,
-    "subIndPe": 374.09,
-    "blWarranted": 315.92,
-    "evEbitda": 294.7
+    "oj": 564.94,
+    "subIndPe": 407.05,
+    "blWarranted": 317.07,
+    "evEbitda": 279.21
    },
    "peerGroup": "Industrials",
-   "peerPe": "10.7x",
+   "peerPe": "11.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.06,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1513": {
    "code": "1513",
@@ -4370,12 +4370,12 @@
    "sector": "Industrials",
    "industry": "Specialty Industrial Machinery",
    "perf": {
-    "basePrice": 131.5,
-    "baseDate": "2026-12-15",
-    "w1": -5.05,
-    "m1": -10.24,
-    "q1": -18.83,
-    "y1": -10.24
+    "basePrice": 137.0,
+    "baseDate": "2026-12-17",
+    "w1": -0.36,
+    "m1": -3.18,
+    "q1": -16.97,
+    "y1": -6.48
    },
    "analystTarget": 183.88,
    "analystHigh": 214.0,
@@ -4384,7 +4384,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 10.479,
-   "trailingEps": 9.19,
+   "trailingEps": 9.4,
    "quality": {
     "score": 5,
     "max": 5,
@@ -4397,27 +4397,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "14.3x",
-   "pb": "2.97x",
-   "divYield": 4.56,
-   "fairValue": 129.56,
+   "pe": "14.6x",
+   "pb": "3.04x",
+   "divYield": 4.46,
+   "fairValue": 130.98,
    "fairRange": "82.09 - 162.41",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 133.89,
+    "fcffDcf": 130.28,
     "rim": 82.09,
     "oj": 162.41,
-    "subIndPe": 129.33,
-    "blWarranted": 117.86,
-    "evEbitda": 151.67
+    "subIndPe": 136.3,
+    "blWarranted": 120.61,
+    "evEbitda": 154.45
    },
    "peerGroup": "Industrials",
-   "peerPe": "10.7x",
+   "peerPe": "11.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.97,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1504": {
    "code": "1504",
@@ -4427,12 +4427,12 @@
    "sector": "Industrials",
    "industry": "Specialty Industrial Machinery",
    "perf": {
-    "basePrice": 53.5,
-    "baseDate": "2026-12-15",
-    "w1": -8.7,
-    "m1": -17.44,
-    "q1": -22.46,
-    "y1": -35.15
+    "basePrice": 56.9,
+    "baseDate": "2026-12-17",
+    "w1": -3.4,
+    "m1": -5.32,
+    "q1": -19.75,
+    "y1": -31.11
    },
    "analystTarget": 92.5,
    "analystHigh": 165.0,
@@ -4441,7 +4441,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 3.307,
-   "trailingEps": 2.82,
+   "trailingEps": 2.79,
    "quality": {
     "score": 5,
     "max": 5,
@@ -4454,27 +4454,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.9x",
-   "pb": "1.30x",
-   "divYield": 3.74,
-   "fairValue": 39.99,
-   "fairRange": "30.19 - 49.63",
+   "pe": "19.5x",
+   "pb": "1.34x",
+   "divYield": 3.62,
+   "fairValue": 40.73,
+   "fairRange": "30.50 - 50.61",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 30.19,
+    "fcffDcf": 30.5,
     "rim": 46.41,
     "oj": 44.37,
-    "subIndPe": 32.85,
-    "blWarranted": 49.63,
-    "evEbitda": 32.15
+    "subIndPe": 34.62,
+    "blWarranted": 50.61,
+    "evEbitda": 33.76
    },
    "peerGroup": "Industrials",
-   "peerPe": "10.7x",
+   "peerPe": "11.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.91,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1503": {
    "code": "1503",
@@ -4484,12 +4484,12 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
    "perf": {
-    "basePrice": 154.5,
-    "baseDate": "2026-12-15",
-    "w1": -4.63,
-    "m1": -9.12,
-    "q1": -20.77,
-    "y1": -6.93
+    "basePrice": 166.0,
+    "baseDate": "2026-12-17",
+    "w1": 2.47,
+    "m1": 1.84,
+    "q1": -15.95,
+    "y1": -0.3
    },
    "analystTarget": 243.5,
    "analystHigh": 277.0,
@@ -4510,27 +4510,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "20.5x",
-   "pb": "2.08x",
-   "divYield": 3.24,
-   "fairValue": 198.78,
+   "pe": "21.3x",
+   "pb": "2.16x",
+   "divYield": 3.12,
+   "fairValue": 202.54,
    "fairRange": "109.98 - 264.48",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 264.48,
     "rim": 109.98,
     "oj": 219.32,
-    "subIndPe": 221.57,
-    "blWarranted": 154.59,
-    "evEbitda": 202.81
+    "subIndPe": 233.5,
+    "blWarranted": 158.44,
+    "evEbitda": 211.45
    },
    "peerGroup": "Industrials",
-   "peerPe": "10.7x",
+   "peerPe": "11.3x",
    "costOfEquity": 8.6,
    "wacc": 8.43,
    "betaAdj": 1.03,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1101": {
    "code": "1101",
@@ -4540,12 +4540,12 @@
    "sector": "Basic Materials",
    "industry": "Building Materials",
    "perf": {
-    "basePrice": 23.0,
-    "baseDate": "2026-12-15",
-    "w1": -5.74,
-    "m1": -15.9,
-    "q1": -3.36,
-    "y1": 3.14
+    "basePrice": 23.15,
+    "baseDate": "2026-12-17",
+    "w1": -5.12,
+    "m1": -12.81,
+    "q1": -5.32,
+    "y1": 3.35
    },
    "analystTarget": 29.17,
    "analystHigh": 30.0,
@@ -4570,24 +4570,24 @@
    "pe": "65.7x",
    "pb": "0.74x",
    "divYield": 3.48,
-   "fairValue": 35.65,
-   "fairRange": "21.60 - 172.03",
+   "fairValue": 36.51,
+   "fairRange": "21.60 - 198.98",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 53.09,
+    "fcffDcf": 54.5,
     "rim": 26.51,
     "oj": 21.6,
-    "subIndPe": 30.14,
-    "blWarranted": 31.63,
-    "evEbitda": 172.03
+    "subIndPe": 31.36,
+    "blWarranted": 32.47,
+    "evEbitda": 198.98
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "14.4x",
+   "peerPe": "15.0x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.79,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1102": {
    "code": "1102",
@@ -4597,21 +4597,21 @@
    "sector": "Basic Materials",
    "industry": "Building Materials",
    "perf": {
-    "basePrice": 31.9,
-    "baseDate": "2026-12-15",
-    "w1": -0.16,
-    "m1": -10.77,
-    "q1": -9.38,
-    "y1": -13.08
+    "basePrice": 32.0,
+    "baseDate": "2026-12-17",
+    "w1": 0.0,
+    "m1": -6.57,
+    "q1": -9.35,
+    "y1": -11.85
    },
-   "analystTarget": 40.78,
+   "analystTarget": 40.18,
    "analystHigh": 52.0,
    "analystLow": 31.6,
    "analystCount": 5,
-   "consensusLabel": null,
+   "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 3.14,
-   "trailingEps": 3.43,
+   "trailingEps": 3.45,
    "quality": {
     "score": 3,
     "max": 5,
@@ -4623,26 +4623,26 @@
     ]
    },
    "pe": "9.9x",
-   "pb": "0.60x",
-   "divYield": 7.21,
-   "fairValue": 35.99,
-   "fairRange": "6.69 - 49.67",
+   "pb": "0.61x",
+   "divYield": 7.17,
+   "fairValue": 36.04,
+   "fairRange": "6.50 - 50.22",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 6.69,
-    "rim": 49.67,
-    "oj": 36.6,
-    "subIndPe": 37.95,
-    "blWarranted": 49.65,
-    "evEbitda": 12.25
+    "fcffDcf": 6.5,
+    "rim": 49.56,
+    "oj": 36.28,
+    "subIndPe": 37.97,
+    "blWarranted": 50.22,
+    "evEbitda": 13.38
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "17.1x",
+   "peerPe": "17.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1216": {
    "code": "1216",
@@ -4652,12 +4652,12 @@
    "sector": "Consumer Defensive",
    "industry": "Packaged Foods",
    "perf": {
-    "basePrice": 78.4,
-    "baseDate": "2026-12-15",
-    "w1": 0.77,
-    "m1": 0.13,
-    "q1": 5.23,
-    "y1": 4.95
+    "basePrice": 76.8,
+    "baseDate": "2026-12-17",
+    "w1": -2.41,
+    "m1": -3.03,
+    "q1": 1.72,
+    "y1": -0.13
    },
    "analystTarget": 82.68,
    "analystHigh": 95.0,
@@ -4666,7 +4666,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 4.653,
-   "trailingEps": 4.2,
+   "trailingEps": 4.15,
    "quality": {
     "score": 5,
     "max": 5,
@@ -4679,27 +4679,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.6x",
-   "pb": "3.08x",
-   "divYield": 3.83,
-   "fairValue": 52.55,
-   "fairRange": "40.36 - 68.15",
+   "pe": "18.3x",
+   "pb": "3.04x",
+   "divYield": 3.88,
+   "fairValue": 53.86,
+   "fairRange": "40.36 - 74.20",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 41.41,
+    "fcffDcf": 42.36,
     "rim": 40.36,
     "oj": 65.81,
-    "subIndPe": 50.34,
-    "blWarranted": 54.42,
-    "evEbitda": 68.15
+    "subIndPe": 52.23,
+    "blWarranted": 55.69,
+    "evEbitda": 74.2
    },
    "peerGroup": "Market",
-   "peerPe": "12.8x",
+   "peerPe": "13.2x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1402": {
    "code": "1402",
@@ -4709,15 +4709,15 @@
    "sector": "Consumer Cyclical",
    "industry": "Textile Manufacturing",
    "perf": {
-    "basePrice": 25.05,
-    "baseDate": "2026-12-15",
-    "w1": -2.53,
-    "m1": -8.74,
-    "q1": -9.89,
-    "y1": -10.22
+    "basePrice": 25.15,
+    "baseDate": "2026-12-17",
+    "w1": -2.52,
+    "m1": -6.85,
+    "q1": -10.5,
+    "y1": -9.86
    },
    "forwardEps": 2.06,
-   "trailingEps": 2.26,
+   "trailingEps": 2.28,
    "quality": {
     "score": 5,
     "max": 5,
@@ -4730,27 +4730,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "11.8x",
+   "pe": "11.9x",
    "pb": "0.57x",
-   "divYield": 4.99,
-   "fairValue": 29.24,
-   "fairRange": "17.64 - 39.84",
+   "divYield": 4.94,
+   "fairValue": 29.99,
+   "fairRange": "18.82 - 40.53",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 38.97,
     "oj": 24.66,
-    "subIndPe": 17.64,
-    "blWarranted": 39.84,
-    "evEbitda": 19.26
+    "subIndPe": 18.82,
+    "blWarranted": 40.53,
+    "evEbitda": 22.07
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.2x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "9904": {
    "code": "9904",
@@ -4760,12 +4760,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Footwear & Accessories",
    "perf": {
-    "basePrice": 24.15,
-    "baseDate": "2026-12-15",
-    "w1": -0.82,
-    "m1": -7.12,
-    "q1": -0.41,
-    "y1": -22.72
+    "basePrice": 24.0,
+    "baseDate": "2026-12-17",
+    "w1": -4.19,
+    "m1": -8.75,
+    "q1": -3.23,
+    "y1": -23.08
    },
    "analystTarget": 30.73,
    "analystHigh": 32.0,
@@ -4783,27 +4783,27 @@
      "獲利為正"
     ]
    },
-   "pe": "5.1x",
-   "pb": "0.35x",
-   "divYield": 5.38,
-   "fairValue": 44.94,
-   "fairRange": "7.30 - 70.17",
+   "pe": "5.0x",
+   "pb": "0.34x",
+   "divYield": 5.46,
+   "fairValue": 45.72,
+   "fairRange": "7.30 - 71.37",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 7.3,
     "rim": 64.82,
     "oj": 46.55,
-    "subIndPe": 34.82,
-    "blWarranted": 70.17,
-    "evEbitda": 25.11
+    "subIndPe": 36.25,
+    "blWarranted": 71.37,
+    "evEbitda": 27.29
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.3x",
+   "peerPe": "12.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "9910": {
    "code": "9910",
@@ -4813,12 +4813,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Footwear & Accessories",
    "perf": {
-    "basePrice": 53.8,
-    "baseDate": "2026-12-15",
-    "w1": -2.36,
-    "m1": -19.1,
-    "q1": -21.35,
-    "y1": -55.35
+    "basePrice": 58.3,
+    "baseDate": "2026-12-17",
+    "w1": 2.64,
+    "m1": -10.72,
+    "q1": -15.63,
+    "y1": -51.62
    },
    "analystTarget": 66.09,
    "analystHigh": 100.0,
@@ -4827,7 +4827,7 @@
    "consensusLabel": "減碼",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 4.466,
-   "trailingEps": 4.16,
+   "trailingEps": 4.13,
    "quality": {
     "score": 5,
     "max": 5,
@@ -4840,27 +4840,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "12.9x",
-   "pb": "2.16x",
-   "divYield": 7.62,
-   "fairValue": 59.86,
-   "fairRange": "35.64 - 91.97",
+   "pe": "12.8x",
+   "pb": "2.15x",
+   "divYield": 7.66,
+   "fairValue": 60.91,
+   "fairRange": "35.64 - 98.10",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 56.01,
+    "fcffDcf": 56.48,
     "rim": 35.64,
     "oj": 63.39,
-    "subIndPe": 73.55,
-    "blWarranted": 51.57,
-    "evEbitda": 91.97
+    "subIndPe": 74.77,
+    "blWarranted": 52.57,
+    "evEbitda": 98.1
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.3x",
+   "peerPe": "12.5x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2105": {
    "code": "2105",
@@ -4870,12 +4870,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Auto Parts",
    "perf": {
-    "basePrice": 28.65,
-    "baseDate": "2026-12-15",
-    "w1": -2.05,
-    "m1": -2.39,
-    "q1": -4.5,
-    "y1": -6.98
+    "basePrice": 28.55,
+    "baseDate": "2026-12-17",
+    "w1": -2.56,
+    "m1": -0.87,
+    "q1": -5.15,
+    "y1": -6.39
    },
    "analystTarget": 31.5,
    "analystHigh": 35.0,
@@ -4899,24 +4899,24 @@
    "pe": "17.2x",
    "pb": "1.04x",
    "divYield": 6.28,
-   "fairValue": 21.08,
-   "fairRange": "12.46 - 36.73",
+   "fairValue": 21.38,
+   "fairRange": "12.72 - 38.67",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 20.73,
     "rim": 25.07,
     "oj": 16.0,
-    "subIndPe": 12.46,
-    "blWarranted": 24.45,
-    "evEbitda": 36.73
+    "subIndPe": 12.72,
+    "blWarranted": 24.84,
+    "evEbitda": 38.67
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.2x",
+   "peerPe": "12.5x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2912": {
    "code": "2912",
@@ -4926,12 +4926,12 @@
    "sector": "Consumer Defensive",
    "industry": "Grocery Stores",
    "perf": {
-    "basePrice": 204.5,
-    "baseDate": "2026-12-15",
-    "w1": 0.0,
-    "m1": -5.1,
-    "q1": -5.1,
-    "y1": -9.31
+    "basePrice": 200.5,
+    "baseDate": "2026-12-17",
+    "w1": -2.91,
+    "m1": -5.87,
+    "q1": -7.82,
+    "y1": -9.68
    },
    "analystTarget": 260.91,
    "analystHigh": 320.0,
@@ -4940,7 +4940,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 12.34,
-   "trailingEps": 11.12,
+   "trailingEps": 11.17,
    "quality": {
     "score": 5,
     "max": 5,
@@ -4953,27 +4953,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.3x",
-   "pb": "4.80x",
-   "divYield": 4.4,
-   "fairValue": 119.45,
-   "fairRange": "61.10 - 184.44",
+   "pe": "18.1x",
+   "pb": "4.75x",
+   "divYield": 4.44,
+   "fairValue": 121.62,
+   "fairRange": "60.41 - 184.44",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 61.1,
+    "fcffDcf": 60.41,
     "rim": 88.16,
     "oj": 184.44,
-    "subIndPe": 124.78,
-    "blWarranted": 132.08,
-    "evEbitda": 116.21
+    "subIndPe": 129.49,
+    "blWarranted": 135.3,
+    "evEbitda": 124.74
    },
    "peerGroup": "Market",
-   "peerPe": "12.8x",
+   "peerPe": "13.2x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2207": {
    "code": "2207",
@@ -4983,12 +4983,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Auto & Truck Dealerships",
    "perf": {
-    "basePrice": 533.0,
-    "baseDate": "2026-12-15",
-    "w1": 3.09,
-    "m1": 1.14,
-    "q1": 0.57,
-    "y1": -10.72
+    "basePrice": 553.0,
+    "baseDate": "2026-12-17",
+    "w1": 4.34,
+    "m1": 4.14,
+    "q1": 3.95,
+    "y1": -5.47
    },
    "analystTarget": 600.0,
    "analystHigh": 600.0,
@@ -4997,7 +4997,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 36.67,
-   "trailingEps": 33.9,
+   "trailingEps": 34.6,
    "quality": {
     "score": 5,
     "max": 5,
@@ -5010,27 +5010,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "13.0x",
-   "pb": "3.20x",
-   "divYield": 3.75,
-   "fairValue": 347.07,
-   "fairRange": "248.93 - 482.58",
+   "pe": "13.3x",
+   "pb": "3.26x",
+   "divYield": 3.68,
+   "fairValue": 348.47,
+   "fairRange": "233.59 - 482.58",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 248.93,
+    "fcffDcf": 233.59,
     "rim": 276.59,
     "oj": 482.58,
-    "subIndPe": 334.58,
-    "blWarranted": 390.7,
-    "evEbitda": 290.46
+    "subIndPe": 341.46,
+    "blWarranted": 398.55,
+    "evEbitda": 307.29
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.2x",
+   "peerPe": "12.5x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2201": {
    "code": "2201",
@@ -5040,12 +5040,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Auto Manufacturers",
    "perf": {
-    "basePrice": 23.05,
-    "baseDate": "2026-12-15",
-    "w1": -5.73,
-    "m1": -12.36,
-    "q1": -22.26,
-    "y1": -30.47
+    "basePrice": 22.95,
+    "baseDate": "2026-12-17",
+    "w1": -6.52,
+    "m1": -10.35,
+    "q1": -25.0,
+    "y1": -30.87
    },
    "analystTarget": 35.05,
    "analystHigh": 36.0,
@@ -5067,27 +5067,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "26.5x",
+   "pe": "26.4x",
    "pb": "0.38x",
    "divYield": 2.43,
-   "fairValue": 42.55,
-   "fairRange": "21.15 - 59.36",
+   "fairValue": 44.62,
+   "fairRange": "28.43 - 61.10",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
-    "rim": 49.31,
+    "rim": 49.49,
     "oj": 28.43,
-    "subIndPe": 39.25,
-    "blWarranted": 59.36,
-    "evEbitda": 21.15
+    "subIndPe": 41.72,
+    "blWarranted": 61.1,
+    "evEbitda": 30.78
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.3x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.82,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1605": {
    "code": "1605",
@@ -5097,12 +5097,12 @@
    "sector": "Basic Materials",
    "industry": "Steel",
    "perf": {
-    "basePrice": 26.9,
-    "baseDate": "2026-12-15",
-    "w1": -8.19,
-    "m1": -19.1,
-    "q1": -26.0,
-    "y1": -8.66
+    "basePrice": 28.7,
+    "baseDate": "2026-12-17",
+    "w1": -1.37,
+    "m1": -7.27,
+    "q1": -22.75,
+    "y1": -4.01
    },
    "analystTarget": 41.0,
    "analystHigh": 42.0,
@@ -5120,27 +5120,27 @@
      "獲利為正"
     ]
    },
-   "pe": "5.5x",
-   "pb": "0.57x",
-   "divYield": 1.86,
-   "fairValue": 54.58,
-   "fairRange": "51.97 - 57.30",
+   "pe": "5.8x",
+   "pb": "0.60x",
+   "divYield": 1.79,
+   "fairValue": 54.98,
+   "fairRange": "51.97 - 58.11",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 52.06,
     "oj": 51.97,
-    "subIndPe": 55.26,
-    "blWarranted": 57.3,
+    "subIndPe": 55.75,
+    "blWarranted": 58.11,
     "evEbitda": null
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "17.1x",
+   "peerPe": "17.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.02,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2603": {
    "code": "2603",
@@ -5150,12 +5150,12 @@
    "sector": "Industrials",
    "industry": "Marine Shipping",
    "perf": {
-    "basePrice": 247.0,
-    "baseDate": "2026-12-15",
-    "w1": -4.82,
-    "m1": -4.08,
-    "q1": 5.78,
-    "y1": 34.6
+    "basePrice": 252.5,
+    "baseDate": "2026-12-17",
+    "w1": -2.7,
+    "m1": -1.56,
+    "q1": 4.12,
+    "y1": 37.23
    },
    "analystTarget": 277.6,
    "analystHigh": 380.0,
@@ -5176,27 +5176,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "6.7x",
-   "pb": "0.88x",
-   "divYield": 6.48,
-   "fairValue": 347.5,
-   "fairRange": "285.53 - 391.48",
+   "pe": "6.6x",
+   "pb": "0.87x",
+   "divYield": 6.57,
+   "fairValue": 351.01,
+   "fairRange": "290.83 - 397.21",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 336.32,
     "rim": 382.78,
     "oj": 328.77,
-    "subIndPe": 285.53,
-    "blWarranted": 391.48,
-    "evEbitda": 372.15
+    "subIndPe": 290.83,
+    "blWarranted": 397.21,
+    "evEbitda": 386.93
    },
    "peerGroup": "Industrials",
-   "peerPe": "12.8x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.79,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2609": {
    "code": "2609",
@@ -5206,12 +5206,12 @@
    "sector": "Industrials",
    "industry": "Marine Shipping",
    "perf": {
-    "basePrice": 56.5,
-    "baseDate": "2026-12-15",
-    "w1": -2.75,
-    "m1": -6.3,
-    "q1": -3.91,
-    "y1": 9.71
+    "basePrice": 58.7,
+    "baseDate": "2026-12-17",
+    "w1": 2.44,
+    "m1": -2.0,
+    "q1": -5.32,
+    "y1": 13.76
    },
    "analystTarget": 68.4,
    "analystHigh": 73.0,
@@ -5219,7 +5219,7 @@
    "analystCount": 5,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 3.726,
+   "forwardEps": 5.198,
    "trailingEps": 8.02,
    "quality": {
     "score": 3,
@@ -5232,26 +5232,26 @@
     ]
    },
    "pe": "7.0x",
-   "pb": "0.57x",
-   "divYield": 3.54,
-   "fairValue": 76.35,
-   "fairRange": "46.71 - 109.00",
+   "pb": "0.56x",
+   "divYield": 3.59,
+   "fairValue": 76.92,
+   "fairRange": "47.58 - 109.00",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 86.0,
     "rim": 109.0,
     "oj": 52.71,
-    "subIndPe": 46.71,
-    "blWarranted": 88.16,
-    "evEbitda": 87.64
+    "subIndPe": 47.58,
+    "blWarranted": 89.17,
+    "evEbitda": 89.85
    },
    "peerGroup": "Industrials",
-   "peerPe": "12.8x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2615": {
    "code": "2615",
@@ -5261,20 +5261,20 @@
    "sector": "Industrials",
    "industry": "Marine Shipping",
    "perf": {
-    "basePrice": 97.9,
-    "baseDate": "2026-12-15",
-    "w1": -4.49,
-    "m1": -8.93,
-    "q1": -12.59,
-    "y1": 25.35
+    "basePrice": 99.3,
+    "baseDate": "2026-12-17",
+    "w1": -2.65,
+    "m1": -6.76,
+    "q1": -17.59,
+    "y1": 27.31
    },
-   "analystTarget": 135.6,
+   "analystTarget": 127.6,
    "analystHigh": 141.0,
-   "analystLow": 123.0,
+   "analystLow": 100.0,
    "analystCount": 5,
-   "consensusLabel": "強力買入",
+   "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 12.77,
+   "forwardEps": 13.83,
    "trailingEps": 18.16,
    "quality": {
     "score": 4,
@@ -5287,27 +5287,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "5.4x",
-   "pb": "0.89x",
-   "divYield": 3.06,
-   "fairValue": 151.8,
-   "fairRange": "124.26 - 174.80",
+   "pe": "5.1x",
+   "pb": "0.84x",
+   "divYield": 3.23,
+   "fairValue": 160.35,
+   "fairRange": "134.30 - 184.29",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 155.19,
-    "rim": 162.94,
-    "oj": 134.78,
-    "subIndPe": 124.26,
-    "blWarranted": 174.8,
-    "evEbitda": 157.92
+    "fcffDcf": 162.2,
+    "rim": 167.1,
+    "oj": 142.84,
+    "subIndPe": 134.3,
+    "blWarranted": 184.29,
+    "evEbitda": 171.8
    },
    "peerGroup": "Industrials",
-   "peerPe": "12.8x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.82,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2618": {
    "code": "2618",
@@ -5317,12 +5317,12 @@
    "sector": "Industrials",
    "industry": "Airlines",
    "perf": {
-    "basePrice": 43.35,
-    "baseDate": "2026-12-15",
-    "w1": -2.03,
-    "m1": -9.21,
-    "q1": 5.22,
-    "y1": 21.94
+    "basePrice": 44.7,
+    "baseDate": "2026-12-17",
+    "w1": 1.71,
+    "m1": -7.07,
+    "q1": 6.3,
+    "y1": 24.86
    },
    "analystTarget": 51.49,
    "analystHigh": 54.5,
@@ -5344,27 +5344,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "8.8x",
-   "pb": "1.59x",
-   "divYield": 4.61,
-   "fairValue": 73.52,
-   "fairRange": "45.11 - 96.74",
+   "pe": "9.0x",
+   "pb": "1.63x",
+   "divYield": 4.51,
+   "fairValue": 74.45,
+   "fairRange": "45.11 - 100.77",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 85.12,
     "rim": 45.11,
     "oj": 78.01,
-    "subIndPe": 82.36,
-    "blWarranted": 60.32,
-    "evEbitda": 96.74
+    "subIndPe": 83.89,
+    "blWarranted": 61.72,
+    "evEbitda": 100.77
    },
    "peerGroup": "Industrials",
-   "peerPe": "12.8x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2610": {
    "code": "2610",
@@ -5374,12 +5374,12 @@
    "sector": "Industrials",
    "industry": "Airlines",
    "perf": {
-    "basePrice": 21.5,
-    "baseDate": "2026-12-15",
-    "w1": 1.65,
-    "m1": -7.33,
-    "q1": 8.04,
-    "y1": 9.97
+    "basePrice": 21.65,
+    "baseDate": "2026-12-17",
+    "w1": 1.88,
+    "m1": -6.28,
+    "q1": 6.39,
+    "y1": 10.18
    },
    "analystTarget": 25.47,
    "analystHigh": 28.0,
@@ -5404,24 +5404,24 @@
    "pe": "9.0x",
    "pb": "1.26x",
    "divYield": 3.77,
-   "fairValue": 27.29,
+   "fairValue": 27.59,
    "fairRange": "24.26 - 30.39",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 24.26,
     "oj": 30.39,
-    "subIndPe": 25.2,
-    "blWarranted": 28.04,
+    "subIndPe": 25.67,
+    "blWarranted": 28.59,
     "evEbitda": null
    },
    "peerGroup": "Industrials",
-   "peerPe": "12.8x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2605": {
    "code": "2605",
@@ -5431,12 +5431,12 @@
    "sector": "Industrials",
    "industry": "Marine Shipping",
    "perf": {
-    "basePrice": 29.1,
-    "baseDate": "2026-12-15",
-    "w1": -5.21,
-    "m1": -14.29,
-    "q1": -16.98,
-    "y1": 12.79
+    "basePrice": 30.05,
+    "baseDate": "2026-12-17",
+    "w1": -3.99,
+    "m1": -6.82,
+    "q1": -19.11,
+    "y1": 12.34
    },
    "analystTarget": 40.27,
    "analystHigh": 43.8,
@@ -5457,27 +5457,27 @@
      "獲利品質/ROE佳"
     ]
    },
-   "pe": "5.0x",
-   "pb": "0.85x",
-   "divYield": 3.44,
-   "fairValue": 40.73,
-   "fairRange": "32.26 - 53.47",
+   "pe": "5.1x",
+   "pb": "0.87x",
+   "divYield": 3.37,
+   "fairValue": 41.2,
+   "fairRange": "32.26 - 54.55",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 32.26,
     "rim": 47.76,
     "oj": 36.4,
-    "subIndPe": 33.38,
-    "blWarranted": 53.47,
-    "evEbitda": 39.44
+    "subIndPe": 34.0,
+    "blWarranted": 54.55,
+    "evEbitda": 40.68
    },
    "peerGroup": "Industrials",
-   "peerPe": "12.8x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6472": {
    "code": "6472",
@@ -5487,12 +5487,12 @@
    "sector": "Healthcare",
    "industry": "Drug Manufacturers - Specialty & Generic",
    "perf": {
-    "basePrice": 303.5,
-    "baseDate": "2026-12-15",
-    "w1": 8.01,
-    "m1": -24.5,
-    "q1": -26.16,
-    "y1": -39.12
+    "basePrice": 339.5,
+    "baseDate": "2026-12-17",
+    "w1": 7.1,
+    "m1": -4.23,
+    "q1": -20.12,
+    "y1": -30.93
    },
    "analystTarget": 541.76,
    "analystHigh": 729.29,
@@ -5514,27 +5514,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "25.4x",
-   "pb": "2.45x",
-   "divYield": 3.29,
-   "fairValue": 502.85,
-   "fairRange": "189.42 - 698.15",
+   "pe": "26.3x",
+   "pb": "2.55x",
+   "divYield": 3.17,
+   "fairValue": 513.79,
+   "fairRange": "189.42 - 699.97",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 695.58,
     "rim": 189.42,
     "oj": 507.16,
-    "subIndPe": 698.15,
-    "blWarranted": 346.42,
-    "evEbitda": 466.78
+    "subIndPe": 699.97,
+    "blWarranted": 355.99,
+    "evEbitda": 544.51
    },
    "peerGroup": "Healthcare",
-   "peerPe": "26.2x",
+   "peerPe": "26.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "1795": {
    "code": "1795",
@@ -5544,12 +5544,12 @@
    "sector": "Healthcare",
    "industry": "Drug Manufacturers - Specialty & Generic",
    "perf": {
-    "basePrice": 140.0,
-    "baseDate": "2026-12-15",
-    "w1": 31.46,
-    "m1": -1.06,
-    "q1": -21.57,
-    "y1": -50.33
+    "basePrice": 165.0,
+    "baseDate": "2026-12-17",
+    "w1": 33.6,
+    "m1": 30.95,
+    "q1": -8.33,
+    "y1": -41.04
    },
    "analystTarget": 281.44,
    "analystHigh": 493.58014,
@@ -5558,7 +5558,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 18.062,
-   "trailingEps": 8.39,
+   "trailingEps": 9.16,
    "quality": {
     "score": 4,
     "max": 5,
@@ -5570,27 +5570,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "16.8x",
-   "pb": "1.50x",
-   "divYield": 1.93,
-   "fairValue": 442.02,
-   "fairRange": "137.86 - 769.94",
+   "pe": "18.4x",
+   "pb": "1.64x",
+   "divYield": 1.76,
+   "fairValue": 425.38,
+   "fairRange": "137.86 - 732.59",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 745.81,
+    "fcffDcf": 666.62,
     "rim": 137.86,
     "oj": 330.26,
-    "subIndPe": 473.82,
-    "blWarranted": 270.09,
-    "evEbitda": 769.94
+    "subIndPe": 475.06,
+    "blWarranted": 278.12,
+    "evEbitda": 732.59
    },
    "peerGroup": "Healthcare",
-   "peerPe": "26.2x",
+   "peerPe": "26.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.91,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6589": {
    "code": "6589",
@@ -5600,12 +5600,12 @@
    "sector": "Healthcare",
    "industry": "Biotechnology",
    "perf": {
-    "basePrice": 42.75,
-    "baseDate": "2026-12-15",
-    "w1": -6.86,
-    "m1": -23.11,
-    "q1": -12.13,
-    "y1": -33.41
+    "basePrice": 44.8,
+    "baseDate": "2026-12-17",
+    "w1": -2.93,
+    "m1": -15.47,
+    "q1": -12.5,
+    "y1": -29.0
    },
    "analystTarget": 111.0,
    "analystHigh": 111.0,
@@ -5614,7 +5614,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 0.57,
-   "trailingEps": -1.67,
+   "trailingEps": -1.68,
    "quality": {
     "score": 4,
     "max": 5,
@@ -5626,25 +5626,25 @@
      "預估盈餘成長"
     ]
    },
-   "pb": "1.64x",
-   "fairValue": 15.27,
-   "fairRange": "4.72 - 18.74",
+   "pb": "1.65x",
+   "fairValue": 15.43,
+   "fairRange": "5.09 - 19.02",
    "fairSource": "機構／學術 3 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 18.74,
     "oj": null,
-    "subIndPe": 4.72,
-    "blWarranted": 18.68,
+    "subIndPe": 5.09,
+    "blWarranted": 19.02,
     "evEbitda": null
    },
    "peerGroup": "Healthcare",
-   "peerPe": "11.8x",
+   "peerPe": "12.8x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "4147": {
    "code": "4147",
@@ -5654,12 +5654,12 @@
    "sector": "Healthcare",
    "industry": "Biotechnology",
    "perf": {
-    "basePrice": 55.8,
-    "baseDate": "2026-12-15",
-    "w1": -3.79,
-    "m1": -13.22,
-    "q1": -6.38,
-    "y1": -12.26
+    "basePrice": 55.9,
+    "baseDate": "2026-12-17",
+    "w1": -5.73,
+    "m1": -12.24,
+    "q1": -10.56,
+    "y1": -12.38
    },
    "analystTarget": 180.0,
    "analystHigh": 180.0,
@@ -5668,7 +5668,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": -1.07,
-   "trailingEps": -0.6,
+   "trailingEps": -0.59,
    "quality": {
     "score": 3,
     "max": 5,
@@ -5681,24 +5681,24 @@
    },
    "pb": "4.07x",
    "divYield": 0.0,
-   "fairValue": 12.25,
-   "fairRange": "6.44 - 15.16",
+   "fairValue": 12.44,
+   "fairRange": "6.44 - 15.44",
    "fairSource": "機構／學術 2 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 6.44,
     "oj": null,
     "subIndPe": null,
-    "blWarranted": 15.16,
+    "blWarranted": 15.44,
     "evEbitda": null
    },
    "peerGroup": "Healthcare",
-   "peerPe": "16.3x",
+   "peerPe": "17.2x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6547": {
    "code": "6547",
@@ -5708,12 +5708,12 @@
    "sector": "Healthcare",
    "industry": "Biotechnology",
    "perf": {
-    "basePrice": 37.75,
-    "baseDate": "2026-12-15",
-    "w1": -9.25,
-    "m1": -19.42,
-    "q1": -36.77,
-    "y1": 0.13
+    "basePrice": 38.4,
+    "baseDate": "2026-12-17",
+    "w1": -10.18,
+    "m1": -14.67,
+    "q1": -36.74,
+    "y1": 2.13
    },
    "analystTarget": 102.0,
    "analystHigh": 102.0,
@@ -5734,24 +5734,24 @@
    },
    "pb": "3.10x",
    "divYield": 0.0,
-   "fairValue": 17.8,
-   "fairRange": "5.74 - 26.46",
+   "fairValue": 18.28,
+   "fairRange": "5.87 - 26.46",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 9.56,
     "rim": 14.56,
     "oj": 26.46,
-    "subIndPe": 17.28,
-    "blWarranted": 23.71,
-    "evEbitda": 5.74
+    "subIndPe": 18.62,
+    "blWarranted": 24.63,
+    "evEbitda": 5.87
    },
    "peerGroup": "Healthcare",
-   "peerPe": "11.8x",
+   "peerPe": "12.8x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3008": {
    "code": "3008",
@@ -5761,12 +5761,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 3875.0,
-    "baseDate": "2026-12-15",
-    "w1": -8.39,
-    "m1": -27.02,
-    "q1": -36.0,
-    "y1": 91.36
+    "basePrice": 4315.0,
+    "baseDate": "2026-12-17",
+    "w1": 0.94,
+    "m1": -4.43,
+    "q1": -28.32,
+    "y1": 111.52
    },
    "analystTarget": 7050.26,
    "analystHigh": 11830.0,
@@ -5788,27 +5788,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "22.3x",
-   "pb": "2.65x",
-   "divYield": 2.06,
-   "fairValue": 2438.57,
-   "fairRange": "1,397.36 - 3,110.36",
+   "pe": "23.3x",
+   "pb": "2.77x",
+   "divYield": 1.98,
+   "fairValue": 2477.99,
+   "fairRange": "1,449.65 - 3,110.36",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 3110.36,
     "rim": 1986.57,
     "oj": 2503.35,
-    "subIndPe": 1397.36,
-    "blWarranted": 2698.09,
-    "evEbitda": 2855.45
+    "subIndPe": 1449.65,
+    "blWarranted": 2797.39,
+    "evEbitda": 2932.65
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 8.6,
    "wacc": 8.6,
    "betaAdj": 1.08,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3406": {
    "code": "3406",
@@ -5818,12 +5818,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 618.0,
-    "baseDate": "2026-12-15",
-    "w1": -10.69,
-    "m1": -37.39,
-    "q1": -32.46,
-    "y1": 47.14
+    "basePrice": 686.0,
+    "baseDate": "2026-12-17",
+    "w1": -1.44,
+    "m1": -16.34,
+    "q1": -28.91,
+    "y1": 64.31
    },
    "analystTarget": 1015.44,
    "analystHigh": 1500.0,
@@ -5832,7 +5832,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 40.605,
-   "trailingEps": 34.02,
+   "trailingEps": 34.35,
    "quality": {
     "score": 5,
     "max": 5,
@@ -5845,27 +5845,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "18.1x",
-   "pb": "2.45x",
-   "divYield": 2.75,
-   "fairValue": 522.88,
-   "fairRange": "307.73 - 736.59",
+   "pe": "18.3x",
+   "pb": "2.47x",
+   "divYield": 2.72,
+   "fairValue": 531.3,
+   "fairRange": "331.10 - 750.66",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 667.68,
+    "fcffDcf": 661.04,
     "rim": 385.12,
     "oj": 573.45,
-    "subIndPe": 307.73,
-    "blWarranted": 523.3,
-    "evEbitda": 736.59
+    "subIndPe": 331.1,
+    "blWarranted": 541.68,
+    "evEbitda": 750.66
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.5x",
+   "peerPe": "9.7x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.04,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2474": {
    "code": "2474",
@@ -5875,12 +5875,12 @@
    "sector": "Industrials",
    "industry": "Metal Fabrication",
    "perf": {
-    "basePrice": 202.5,
-    "baseDate": "2026-12-15",
-    "w1": 2.02,
-    "m1": 3.85,
-    "q1": -0.49,
-    "y1": 8.58
+    "basePrice": 205.0,
+    "baseDate": "2026-12-17",
+    "w1": 0.99,
+    "m1": 3.27,
+    "q1": -1.68,
+    "y1": 7.61
    },
    "analystTarget": 199.6,
    "analystHigh": 270.0,
@@ -5900,27 +5900,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "15.8x",
-   "pb": "0.81x",
-   "divYield": 5.07,
-   "fairValue": 185.56,
-   "fairRange": "5.18 - 240.18",
+   "pe": "16.2x",
+   "pb": "0.83x",
+   "divYield": 4.95,
+   "fairValue": 191.95,
+   "fairRange": "7.21 - 251.61",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
-    "rim": 237.81,
-    "oj": 173.3,
-    "subIndPe": 137.99,
-    "blWarranted": 240.18,
-    "evEbitda": 5.18
+    "rim": 245.26,
+    "oj": 173.92,
+    "subIndPe": 145.42,
+    "blWarranted": 251.61,
+    "evEbitda": 7.21
    },
    "peerGroup": "Industrials",
-   "peerPe": "10.7x",
+   "peerPe": "11.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3023": {
    "code": "3023",
@@ -5930,12 +5930,12 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 278.0,
-    "baseDate": "2026-12-15",
-    "w1": -2.11,
-    "m1": 6.92,
-    "q1": -12.72,
-    "y1": 34.62
+    "basePrice": 287.0,
+    "baseDate": "2026-12-17",
+    "w1": -3.2,
+    "m1": 7.09,
+    "q1": -9.46,
+    "y1": 41.73
    },
    "analystTarget": 348.38,
    "analystHigh": 390.0,
@@ -5943,7 +5943,7 @@
    "analystCount": 8,
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 17.436,
+   "forwardEps": 17.341,
    "trailingEps": 14.12,
    "quality": {
     "score": 4,
@@ -5956,27 +5956,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "19.7x",
-   "pb": "3.76x",
-   "divYield": 3.6,
-   "fairValue": 194.75,
-   "fairRange": "129.76 - 270.87",
+   "pe": "19.4x",
+   "pb": "3.71x",
+   "divYield": 3.64,
+   "fairValue": 197.88,
+   "fairRange": "134.61 - 270.87",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 230.39,
     "rim": 134.65,
     "oj": 270.87,
-    "subIndPe": 129.76,
-    "blWarranted": 198.64,
-    "evEbitda": 159.05
+    "subIndPe": 134.61,
+    "blWarranted": 205.96,
+    "evEbitda": 165.3
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.83,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6533": {
    "code": "6533",
@@ -5986,12 +5986,12 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "perf": {
-    "basePrice": 194.5,
-    "baseDate": "2026-12-15",
-    "w1": -16.16,
-    "m1": -22.04,
-    "q1": -13.36,
-    "y1": -22.2
+    "basePrice": 234.5,
+    "baseDate": "2026-12-17",
+    "w1": 2.4,
+    "m1": 1.08,
+    "q1": -6.76,
+    "y1": -6.01
    },
    "analystTarget": 343.33,
    "analystHigh": 430.0,
@@ -6000,7 +6000,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 7.322,
-   "trailingEps": -5.71,
+   "trailingEps": -5.49,
    "quality": {
     "score": 4,
     "max": 5,
@@ -6012,25 +6012,25 @@
      "預估盈餘成長"
     ]
    },
-   "pb": "2.23x",
-   "fairValue": 75.48,
-   "fairRange": "16.76 - 126.27",
+   "pb": "2.44x",
+   "fairValue": 78.01,
+   "fairRange": "17.58 - 129.98",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 21.35,
     "rim": 99.71,
     "oj": null,
-    "subIndPe": 64.12,
-    "blWarranted": 126.27,
-    "evEbitda": 16.76
+    "subIndPe": 68.0,
+    "blWarranted": 129.98,
+    "evEbitda": 17.58
    },
    "peerGroup": "Technology",
-   "peerPe": "12.5x",
+   "peerPe": "13.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 1.09,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6789": {
    "code": "6789",
@@ -6040,12 +6040,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 279.5,
-    "baseDate": "2026-12-15",
-    "w1": -14.92,
-    "m1": -30.21,
-    "q1": -34.24,
-    "y1": 5.47
+    "basePrice": 311.0,
+    "baseDate": "2026-12-17",
+    "w1": -5.33,
+    "m1": -10.12,
+    "q1": -28.26,
+    "y1": 19.16
    },
    "analystTarget": 398.75,
    "analystHigh": 500.0,
@@ -6054,7 +6054,7 @@
    "consensusLabel": null,
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 7.142,
-   "trailingEps": 6.01,
+   "trailingEps": 6.4,
    "quality": {
     "score": 5,
     "max": 5,
@@ -6067,27 +6067,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "46.4x",
-   "pb": "4.67x",
-   "divYield": 1.07,
-   "fairValue": 105.14,
-   "fairRange": "74.69 - 188.78",
+   "pe": "49.4x",
+   "pb": "4.97x",
+   "divYield": 1.01,
+   "fairValue": 104.03,
+   "fairRange": "74.69 - 173.49",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 115.69,
+    "fcffDcf": 110.03,
     "rim": 74.69,
     "oj": 84.2,
-    "subIndPe": 90.79,
-    "blWarranted": 110.15,
-    "evEbitda": 188.78
+    "subIndPe": 93.9,
+    "blWarranted": 113.0,
+    "evEbitda": 173.49
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.2x",
+   "peerPe": "15.7x",
    "costOfEquity": 9.74,
-   "wacc": 9.53,
+   "wacc": 9.51,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6805": {
    "code": "6805",
@@ -6097,21 +6097,21 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "perf": {
-    "basePrice": 1275.0,
-    "baseDate": "2026-12-15",
-    "w1": -21.3,
-    "m1": -35.44,
-    "q1": -37.04,
-    "y1": -13.85
+    "basePrice": 1335.0,
+    "baseDate": "2026-12-17",
+    "w1": -14.42,
+    "m1": -19.58,
+    "q1": -36.12,
+    "y1": -7.93
    },
-   "analystTarget": 2907.8,
-   "analystHigh": 4026.6284,
-   "analystLow": 2411.355,
+   "analystTarget": 2903.49,
+   "analystHigh": 4020.6685,
+   "analystLow": 2407.7861,
    "analystCount": 9,
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 107.772,
-   "trailingEps": 54.8,
+   "trailingEps": 55.66,
    "quality": {
     "score": 5,
     "max": 5,
@@ -6124,27 +6124,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "23.2x",
-   "pb": "9.03x",
-   "divYield": 0.98,
-   "fairValue": 1982.99,
-   "fairRange": "1,251.74 - 3,099.64",
+   "pe": "23.6x",
+   "pb": "9.17x",
+   "divYield": 0.97,
+   "fairValue": 2026.86,
+   "fairRange": "1,295.70 - 3,099.82",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 2553.44,
+    "fcffDcf": 2516.54,
     "rim": null,
-    "oj": 3099.64,
-    "subIndPe": 1251.74,
-    "blWarranted": 1494.91,
-    "evEbitda": 1401.04
+    "oj": 3099.82,
+    "subIndPe": 1295.7,
+    "blWarranted": 1560.55,
+    "evEbitda": 1432.58
    },
    "peerGroup": "Electronic Components",
-   "peerPe": "10.7x",
+   "peerPe": "11.1x",
    "costOfEquity": 8.6,
    "wacc": 8.52,
    "betaAdj": 0.98,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3596": {
    "code": "3596",
@@ -6154,12 +6154,12 @@
    "sector": "Technology",
    "industry": "Communication Equipment",
    "perf": {
-    "basePrice": 141.5,
-    "baseDate": "2026-12-15",
-    "w1": 2.54,
-    "m1": 5.2,
-    "q1": -8.71,
-    "y1": -20.51
+    "basePrice": 151.0,
+    "baseDate": "2026-12-17",
+    "w1": 4.86,
+    "m1": 13.96,
+    "q1": -1.95,
+    "y1": -15.88
    },
    "analystTarget": 195.83,
    "analystHigh": 230.0,
@@ -6168,7 +6168,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 14.758,
-   "trailingEps": 12.83,
+   "trailingEps": 13.19,
    "quality": {
     "score": 3,
     "max": 5,
@@ -6179,27 +6179,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "10.8x",
-   "pb": "1.81x",
-   "divYield": 6.36,
-   "fairValue": 170.18,
+   "pe": "11.2x",
+   "pb": "1.86x",
+   "divYield": 6.19,
+   "fairValue": 171.15,
    "fairRange": "126.22 - 211.18",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 196.6,
+    "fcffDcf": 189.92,
     "rim": 126.22,
     "oj": 211.18,
-    "subIndPe": 134.59,
-    "blWarranted": 169.44,
-    "evEbitda": 160.08
+    "subIndPe": 139.14,
+    "blWarranted": 175.13,
+    "evEbitda": 161.63
    },
    "peerGroup": "Technology",
-   "peerPe": "13.0x",
+   "peerPe": "13.5x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.84,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6409": {
    "code": "6409",
@@ -6209,12 +6209,12 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
    "perf": {
-    "basePrice": 685.0,
-    "baseDate": "2026-12-15",
-    "w1": -6.93,
-    "m1": -16.05,
-    "q1": -21.26,
-    "y1": -30.1
+    "basePrice": 724.0,
+    "baseDate": "2026-12-17",
+    "w1": -5.36,
+    "m1": -8.35,
+    "q1": -17.45,
+    "y1": -25.67
    },
    "analystTarget": 1035.56,
    "analystHigh": 1600.0,
@@ -6235,27 +6235,27 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "26.1x",
-   "pb": "6.85x",
-   "divYield": 5.37,
-   "fairValue": 828.94,
-   "fairRange": "258.58 - 1,256.52",
+   "pe": "26.7x",
+   "pb": "6.99x",
+   "divYield": 5.26,
+   "fairValue": 841.72,
+   "fairRange": "258.58 - 1,248.69",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 1256.52,
+    "fcffDcf": 1248.69,
     "rim": 258.58,
     "oj": 1089.59,
-    "subIndPe": 750.57,
-    "blWarranted": 548.21,
-    "evEbitda": 883.82
+    "subIndPe": 790.99,
+    "blWarranted": 561.81,
+    "evEbitda": 909.23
    },
    "peerGroup": "Industrials",
-   "peerPe": "10.7x",
+   "peerPe": "11.3x",
    "costOfEquity": 8.6,
    "wacc": 8.53,
    "betaAdj": 0.97,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "3701": {
    "code": "3701",
@@ -6265,12 +6265,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "perf": {
-    "basePrice": 53.3,
-    "baseDate": "2026-12-15",
-    "w1": -16.85,
-    "m1": -22.19,
-    "q1": 37.37,
-    "y1": 38.44
+    "basePrice": 54.7,
+    "baseDate": "2026-12-17",
+    "w1": -15.85,
+    "m1": -4.87,
+    "q1": 32.61,
+    "y1": 38.48
    },
    "trailingEps": -3.44,
    "quality": {
@@ -6279,26 +6279,26 @@
     "label": "0/5 留意景氣/現金流波動",
     "passed": []
    },
-   "pb": "2.73x",
+   "pb": "2.71x",
    "divYield": 0.38,
-   "fairValue": 17.78,
-   "fairRange": "8.32 - 22.51",
+   "fairValue": 18.19,
+   "fairRange": "8.32 - 23.12",
    "fairSource": "機構／學術 2 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 8.32,
     "oj": null,
     "subIndPe": null,
-    "blWarranted": 22.51,
+    "blWarranted": 23.12,
     "evEbitda": null
    },
    "peerGroup": "Computer Hardware",
-   "peerPe": "9.6x",
+   "peerPe": "9.8x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.87,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "4931": {
    "code": "4931",
@@ -6308,14 +6308,14 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
    "perf": {
-    "basePrice": 125.5,
-    "baseDate": "2026-12-15",
-    "w1": -15.2,
-    "m1": -30.08,
-    "q1": -44.22,
-    "y1": -26.82
+    "basePrice": 136.5,
+    "baseDate": "2026-12-17",
+    "w1": -8.7,
+    "m1": -11.07,
+    "q1": -41.42,
+    "y1": -21.33
    },
-   "trailingEps": 7.55,
+   "trailingEps": 7.76,
    "quality": {
     "score": 4,
     "max": 5,
@@ -6330,24 +6330,24 @@
    "pe": "16.5x",
    "pb": "4.74x",
    "divYield": 1.94,
-   "fairValue": 83.53,
-   "fairRange": "56.63 - 109.34",
+   "fairValue": 86.17,
+   "fairRange": "61.34 - 112.75",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 103.39,
-    "rim": 61.94,
-    "oj": 109.34,
-    "subIndPe": 56.63,
-    "blWarranted": 79.2,
-    "evEbitda": 81.73
+    "rim": 63.29,
+    "oj": 112.75,
+    "subIndPe": 61.34,
+    "blWarranted": 82.42,
+    "evEbitda": 84.77
    },
    "peerGroup": "Industrials",
-   "peerPe": "10.7x",
+   "peerPe": "11.3x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.86,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "2342": {
    "code": "2342",
@@ -6357,12 +6357,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 27.05,
-    "baseDate": "2026-12-15",
-    "w1": -9.23,
-    "m1": -23.59,
-    "q1": -29.56,
-    "y1": -4.42
+    "basePrice": 29.2,
+    "baseDate": "2026-12-17",
+    "w1": -4.26,
+    "m1": -7.45,
+    "q1": -26.26,
+    "y1": 0.17
    },
    "forwardEps": 1.84,
    "trailingEps": -0.47,
@@ -6376,25 +6376,25 @@
      "預估盈餘成長"
     ]
    },
-   "pb": "1.85x",
-   "fairValue": 17.77,
+   "pb": "1.95x",
+   "fairValue": 18.04,
    "fairRange": "3.75 - 23.21",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 3.75,
     "rim": 18.58,
     "oj": 23.21,
-    "subIndPe": 20.25,
-    "blWarranted": 21.97,
-    "evEbitda": 4.1
+    "subIndPe": 20.96,
+    "blWarranted": 22.35,
+    "evEbitda": 4.04
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "15.7x",
+   "peerPe": "16.3x",
    "costOfEquity": 9.54,
    "wacc": 9.07,
    "betaAdj": 1.27,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "4716": {
    "code": "4716",
@@ -6404,12 +6404,12 @@
    "sector": "Basic Materials",
    "industry": "Specialty Chemicals",
    "perf": {
-    "basePrice": 12.45,
-    "baseDate": "2026-12-15",
-    "w1": -0.8,
-    "m1": -36.96,
-    "q1": -23.62,
-    "y1": -24.55
+    "basePrice": 12.75,
+    "baseDate": "2026-12-17",
+    "w1": 2.0,
+    "m1": -26.93,
+    "q1": -24.11,
+    "y1": -23.88
    },
    "trailingEps": -0.12,
    "quality": {
@@ -6423,24 +6423,24 @@
    },
    "pb": "1.06x",
    "divYield": 0.0,
-   "fairValue": 10.62,
-   "fairRange": "7.71 - 12.08",
+   "fairValue": 10.75,
+   "fairRange": "7.71 - 12.27",
    "fairSource": "機構／學術 2 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 7.71,
     "oj": null,
     "subIndPe": null,
-    "blWarranted": 12.08,
+    "blWarranted": 12.27,
     "evEbitda": null
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "15.6x",
+   "peerPe": "16.0x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "4989": {
    "code": "4989",
@@ -6450,12 +6450,12 @@
    "sector": "Basic Materials",
    "industry": "Copper",
    "perf": {
-    "basePrice": 37.6,
-    "baseDate": "2026-12-15",
-    "w1": -17.27,
-    "m1": -37.44,
-    "q1": -35.51,
-    "y1": -7.5
+    "basePrice": 39.8,
+    "baseDate": "2026-12-17",
+    "w1": -10.86,
+    "m1": -22.11,
+    "q1": -33.56,
+    "y1": 0.38
    },
    "trailingEps": -0.52,
    "quality": {
@@ -6464,25 +6464,25 @@
     "label": "0/5 留意景氣/現金流波動",
     "passed": []
    },
-   "pb": "1.79x",
-   "fairValue": 18.09,
-   "fairRange": "11.84 - 21.22",
+   "pb": "1.82x",
+   "fairValue": 18.31,
+   "fairRange": "11.84 - 21.55",
    "fairSource": "機構／學術 2 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 11.84,
     "oj": null,
     "subIndPe": null,
-    "blWarranted": 21.22,
+    "blWarranted": 21.55,
     "evEbitda": null
    },
    "peerGroup": "Basic Materials",
-   "peerPe": "15.6x",
+   "peerPe": "16.0x",
    "costOfEquity": 9.61,
    "wacc": null,
    "betaAdj": 1.28,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "6443": {
    "code": "6443",
@@ -6492,15 +6492,15 @@
    "sector": "Technology",
    "industry": "Solar",
    "perf": {
-    "basePrice": 21.85,
-    "baseDate": "2026-12-15",
-    "w1": -12.6,
-    "m1": -17.7,
-    "q1": -3.74,
-    "y1": -6.02
+    "basePrice": 23.0,
+    "baseDate": "2026-12-17",
+    "w1": -5.93,
+    "m1": -8.91,
+    "q1": -3.16,
+    "y1": -0.43
    },
    "forwardEps": 2.17,
-   "trailingEps": -5.85,
+   "trailingEps": -6.18,
    "quality": {
     "score": 2,
     "max": 5,
@@ -6510,25 +6510,25 @@
      "預估盈餘成長"
     ]
    },
-   "pb": "3.91x",
-   "fairValue": 22.06,
+   "pb": "4.13x",
+   "fairValue": 22.45,
    "fairRange": "14.38 - 28.94",
    "fairSource": "機構／學術 4 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": 14.38,
     "oj": 28.94,
-    "subIndPe": 19.79,
-    "blWarranted": 22.43,
+    "subIndPe": 20.46,
+    "blWarranted": 23.11,
     "evEbitda": null
    },
    "peerGroup": "Technology",
-   "peerPe": "13.0x",
+   "peerPe": "13.5x",
    "costOfEquity": 8.6,
    "wacc": null,
    "betaAdj": 0.88,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "7203": {
    "code": "7203",
@@ -6538,12 +6538,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Auto Manufacturers",
    "perf": {
-    "basePrice": 3429.0,
-    "baseDate": "2026-12-15",
-    "w1": 0.29,
-    "m1": 0.32,
-    "q1": 13.51,
-    "y1": 2.97
+    "basePrice": 3284.0,
+    "baseDate": "2026-12-17",
+    "w1": -2.64,
+    "m1": -3.81,
+    "q1": 8.24,
+    "y1": -1.94
    },
    "analystTarget": 3882.8,
    "analystHigh": 4800.0,
@@ -6552,7 +6552,7 @@
    "consensusLabel": "買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 324.22,
-   "trailingEps": 345.15,
+   "trailingEps": 334.08,
    "quality": {
     "score": 4,
     "max": 5,
@@ -6564,26 +6564,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "9.6x",
-   "pb": "1.04x",
-   "fairValue": 3570.5,
-   "fairRange": "854.51 - 4,686.63",
+   "pe": "9.8x",
+   "pb": "1.03x",
+   "fairValue": 3671.14,
+   "fairRange": "957.72 - 4,778.44",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
-    "fcffDcf": 854.51,
-    "rim": 3686.95,
-    "oj": 4268.73,
-    "subIndPe": 4043.5,
-    "blWarranted": 4686.63,
-    "evEbitda": 1990.01
+    "fcffDcf": 957.72,
+    "rim": 3685.52,
+    "oj": 4262.03,
+    "subIndPe": 4285.65,
+    "blWarranted": 4778.44,
+    "evEbitda": 2322.84
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "12.3x",
+   "peerPe": "13.1x",
    "costOfEquity": 8.6,
    "wacc": 8.4,
    "betaAdj": 0.78,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "0700": {
    "code": "0700",
@@ -6593,16 +6593,16 @@
    "sector": "Communication Services",
    "industry": "Internet Content & Information",
    "perf": {
-    "basePrice": 345.4,
-    "baseDate": "2026-12-15",
-    "w1": -1.14,
-    "m1": -10.66,
-    "q1": -21.29,
-    "y1": -42.1
+    "basePrice": 341.2,
+    "baseDate": "2026-12-17",
+    "w1": -2.35,
+    "m1": -9.26,
+    "q1": -19.91,
+    "y1": -43.6
    },
    "analystTarget": 561.91,
-   "analystHigh": 774.23975,
-   "analystLow": 357.01926,
+   "analystHigh": 774.107,
+   "analystLow": 356.95804,
    "analystCount": 41,
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
@@ -6619,26 +6619,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "12.1x",
-   "pb": "2.17x",
-   "fairValue": 350.38,
-   "fairRange": "262.63 - 410.50",
+   "pe": "12.0x",
+   "pb": "2.16x",
+   "fairValue": 354.67,
+   "fairRange": "263.73 - 420.40",
    "fairSource": "機構／學術 3 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": null,
     "oj": 357.98,
-    "subIndPe": 262.63,
-    "blWarranted": 410.5,
+    "subIndPe": 263.73,
+    "blWarranted": 420.4,
     "evEbitda": null
    },
    "peerGroup": "Market",
-   "peerPe": "13.2x",
+   "peerPe": "13.3x",
    "costOfEquity": 8.77,
    "wacc": null,
    "betaAdj": 0.89,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "NVDA": {
    "code": "NVDA",
@@ -6648,12 +6648,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 120.065,
+    "basePrice": 123.28,
     "baseDate": "2026-12-16",
-    "w1": -9.6,
-    "m1": -23.1,
-    "q1": -43.87,
-    "y1": -32.44
+    "w1": -7.18,
+    "m1": -21.05,
+    "q1": -42.37,
+    "y1": -27.88
    },
    "analystTarget": 232.07,
    "analystHigh": 350.0,
@@ -6675,26 +6675,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "13.4x",
-   "pb": "10.83x",
-   "fairValue": 308.29,
-   "fairRange": "251.54 - 362.97",
+   "pe": "13.7x",
+   "pb": "11.12x",
+   "fairValue": 308.91,
+   "fairRange": "255.04 - 362.97",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 260.84,
     "rim": null,
     "oj": 362.97,
-    "subIndPe": 251.54,
-    "blWarranted": 352.11,
-    "evEbitda": 300.13
+    "subIndPe": 255.04,
+    "blWarranted": 350.28,
+    "evEbitda": 304.55
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "14.0x",
+   "peerPe": "14.2x",
    "costOfEquity": 10.31,
    "wacc": 10.26,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "AAPL": {
    "code": "AAPL",
@@ -6704,12 +6704,12 @@
    "sector": "Technology",
    "industry": "Consumer Electronics",
    "perf": {
-    "basePrice": 327.34,
+    "basePrice": 326.57,
     "baseDate": "2026-12-16",
-    "w1": -7.08,
-    "m1": -7.21,
-    "q1": -1.53,
-    "y1": 19.2
+    "w1": -7.3,
+    "m1": -7.43,
+    "q1": -1.76,
+    "y1": 20.13
    },
    "analystTarget": 350.33,
    "analystHigh": 425.0,
@@ -6731,26 +6731,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "37.0x",
-   "pb": "42.44x",
-   "fairValue": 139.98,
-   "fairRange": "104.14 - 180.17",
+   "pe": "36.9x",
+   "pb": "42.34x",
+   "fairValue": 141.2,
+   "fairRange": "105.59 - 180.17",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 158.06,
     "rim": null,
     "oj": 180.17,
-    "subIndPe": 104.14,
-    "blWarranted": 123.49,
-    "evEbitda": 134.51
+    "subIndPe": 105.59,
+    "blWarranted": 126.88,
+    "evEbitda": 134.49
    },
    "peerGroup": "Technology",
-   "peerPe": "14.0x",
+   "peerPe": "14.2x",
    "costOfEquity": 9.05,
    "wacc": 8.78,
    "betaAdj": 1.03,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "TSLA": {
    "code": "TSLA",
@@ -6760,12 +6760,12 @@
    "sector": "Consumer Cyclical",
    "industry": "Auto Manufacturers",
    "perf": {
-    "basePrice": 361.6902,
+    "basePrice": 363.56,
     "baseDate": "2026-12-16",
-    "w1": 3.63,
-    "m1": -4.75,
-    "q1": 1.01,
-    "y1": -26.17
+    "w1": 4.17,
+    "m1": -4.26,
+    "q1": 1.53,
+    "y1": -22.19
    },
    "analystTarget": 406.72,
    "analystHigh": 600.0,
@@ -6787,26 +6787,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "401.9x",
-   "pb": "16.01x",
-   "fairValue": 33.02,
-   "fairRange": "22.49 - 77.84",
+   "pe": "404.0x",
+   "pb": "16.10x",
+   "fairValue": 32.88,
+   "fairRange": "22.49 - 77.32",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 30.39,
     "rim": 22.49,
     "oj": 22.99,
-    "subIndPe": 28.13,
-    "blWarranted": 43.16,
-    "evEbitda": 77.84
+    "subIndPe": 28.25,
+    "blWarranted": 42.47,
+    "evEbitda": 77.32
    },
    "peerGroup": "Consumer Cyclical",
-   "peerPe": "15.6x",
+   "peerPe": "15.7x",
    "costOfEquity": 10.31,
    "wacc": 9.52,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "MSFT": {
    "code": "MSFT",
@@ -6816,12 +6816,12 @@
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "perf": {
-    "basePrice": 425.535,
+    "basePrice": 422.29,
     "baseDate": "2026-12-16",
-    "w1": -7.07,
-    "m1": -17.85,
-    "q1": -13.21,
-    "y1": -10.68
+    "w1": -7.77,
+    "m1": -18.48,
+    "q1": -13.87,
+    "y1": -11.31
    },
    "analystTarget": 634.7,
    "analystHigh": 870.0,
@@ -6829,7 +6829,7 @@
    "analystCount": 54,
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 24.204,
+   "forwardEps": 24.228,
    "trailingEps": 19.16,
    "quality": {
     "score": 5,
@@ -6843,26 +6843,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "22.2x",
-   "pb": "6.72x",
-   "fairValue": 363.64,
-   "fairRange": "193.88 - 468.64",
+   "pe": "22.0x",
+   "pb": "6.67x",
+   "fairValue": 366.94,
+   "fairRange": "193.88 - 479.34",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 362.39,
     "rim": 193.88,
     "oj": 427.93,
-    "subIndPe": 243.77,
-    "blWarranted": 468.64,
-    "evEbitda": 431.43
+    "subIndPe": 247.17,
+    "blWarranted": 479.34,
+    "evEbitda": 432.98
    },
    "peerGroup": "Technology",
-   "peerPe": "14.0x",
+   "peerPe": "14.2x",
    "costOfEquity": 9.02,
    "wacc": 8.67,
    "betaAdj": 1.03,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "AMD": {
    "code": "AMD",
@@ -6872,12 +6872,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 438.923,
+    "basePrice": 454.45,
     "baseDate": "2026-12-16",
-    "w1": 0.25,
-    "m1": -12.96,
-    "q1": -14.36,
-    "y1": 109.84
+    "w1": 3.79,
+    "m1": -9.88,
+    "q1": -11.33,
+    "y1": 129.39
    },
    "analystTarget": 643.13,
    "analystHigh": 1250.0,
@@ -6885,7 +6885,7 @@
    "analystCount": 49,
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
-   "forwardEps": 17.641,
+   "forwardEps": 17.606,
    "trailingEps": 4.68,
    "quality": {
     "score": 5,
@@ -6899,26 +6899,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "93.8x",
-   "pb": "10.53x",
-   "fairValue": 242.32,
+   "pe": "97.1x",
+   "pb": "10.90x",
+   "fairValue": 242.69,
    "fairRange": "134.50 - 342.47",
    "fairSource": "機構／學術 6 模型（公開財報估算）",
    "models": {
     "fcffDcf": 161.64,
     "rim": 134.5,
     "oj": 342.47,
-    "subIndPe": 223.96,
-    "blWarranted": 334.79,
-    "evEbitda": 144.26
+    "subIndPe": 225.39,
+    "blWarranted": 334.35,
+    "evEbitda": 146.98
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "11.7x",
+   "peerPe": "11.8x",
    "costOfEquity": 10.31,
    "wacc": 10.04,
    "betaAdj": 1.3,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "AVGO": {
    "code": "AVGO",
@@ -6928,12 +6928,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 358.4,
+    "basePrice": 360.68,
     "baseDate": "2026-12-16",
-    "w1": 13.29,
-    "m1": 7.5,
-    "q1": 5.56,
-    "y1": 5.01
+    "w1": 14.01,
+    "m1": 8.18,
+    "q1": 6.24,
+    "y1": 10.63
    },
    "analystTarget": 502.07,
    "analystHigh": 690.0,
@@ -6942,7 +6942,7 @@
    "consensusLabel": "強力買入",
    "analystSource": "Yahoo Finance 分析師共識",
    "forwardEps": 30.687,
-   "trailingEps": 9.31,
+   "trailingEps": 9.36,
    "quality": {
     "score": 5,
     "max": 5,
@@ -6956,25 +6956,25 @@
     ]
    },
    "pe": "38.5x",
-   "pb": "15.23x",
-   "fairValue": 499.25,
-   "fairRange": "321.03 - 681.46",
+   "pb": "15.32x",
+   "fairValue": 502.53,
+   "fairRange": "330.45 - 681.46",
    "fairSource": "機構／學術 5 模型（公開財報估算）",
    "models": {
     "fcffDcf": 428.46,
     "rim": null,
     "oj": 681.46,
-    "subIndPe": 399.58,
-    "blWarranted": 555.74,
-    "evEbitda": 321.03
+    "subIndPe": 405.16,
+    "blWarranted": 560.46,
+    "evEbitda": 330.45
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "14.0x",
+   "peerPe": "14.2x",
    "costOfEquity": 9.96,
    "wacc": 9.72,
    "betaAdj": 1.23,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   },
   "TSM": {
    "code": "TSM",
@@ -6984,12 +6984,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "perf": {
-    "basePrice": 328.815,
+    "basePrice": 333.4,
     "baseDate": "2026-12-16",
-    "w1": -3.69,
-    "m1": -11.95,
-    "q1": -21.28,
-    "y1": 14.62
+    "w1": -2.35,
+    "m1": -10.72,
+    "q1": -20.19,
+    "y1": 20.38
    },
    "analystTarget": 592.09,
    "analystHigh": 1000.0,
@@ -7011,26 +7011,26 @@
      "預估盈餘成長"
     ]
    },
-   "pe": "21.7x",
-   "pb": "63.16x",
-   "fairValue": 349.07,
-   "fairRange": "217.50 - 451.01",
+   "pe": "22.0x",
+   "pb": "64.04x",
+   "fairValue": 352.4,
+   "fairRange": "218.89 - 451.01",
    "fairSource": "機構／學術 3 模型（公開財報估算）",
    "models": {
     "fcffDcf": null,
     "rim": null,
     "oj": 451.01,
-    "subIndPe": 217.5,
-    "blWarranted": 371.29,
+    "subIndPe": 218.89,
+    "blWarranted": 378.58,
     "evEbitda": null
    },
    "peerGroup": "Semiconductors",
-   "peerPe": "11.7x",
+   "peerPe": "11.8x",
    "costOfEquity": 9.4,
    "wacc": null,
    "betaAdj": 1.11,
    "cyclicalNormalized": false,
-   "updatedAt": "2026-12-17 01:54"
+   "updatedAt": "2026-12-17 10:39"
   }
  }
 }
